@@ -1,0 +1,601 @@
+account_id,segment,city
+1,Mid-market,Ahmedabad
+2,Small business,Chennai
+3,Mid-market,Ahmedabad
+4,Mid-market,Kolkata
+5,Small business,Pune
+6,Enterprise,Ahmedabad
+7,Mid-market,Hyderabad
+8,Mid-market,Pune
+9,Small business,Delhi
+10,Small business,Ahmedabad
+11,Small business,Hyderabad
+12,Enterprise,Kolkata
+13,Mid-market,Chennai
+14,Mid-market,Kolkata
+15,Small business,Bengaluru
+16,Small business,Bengaluru
+17,Small business,Hyderabad
+18,Small business,Pune
+19,Mid-market,Kolkata
+20,Mid-market,Chennai
+21,Mid-market,Pune
+22,Small business,Hyderabad
+23,Enterprise,Ahmedabad
+24,Enterprise,Pune
+25,Mid-market,Chennai
+26,Small business,Ahmedabad
+27,Small business,Bengaluru
+28,Small business,Ahmedabad
+29,Small business,Mumbai
+30,Mid-market,Delhi
+31,Mid-market,Kolkata
+32,Enterprise,Pune
+33,Small business,Ahmedabad
+34,Small business,Pune
+35,Small business,Pune
+36,Small business,Delhi
+37,Small business,Bengaluru
+38,Small business,Bengaluru
+39,Small business,Delhi
+40,Mid-market,Bengaluru
+41,Small business,Hyderabad
+42,Mid-market,Kolkata
+43,Mid-market,Ahmedabad
+44,Small business,Chennai
+45,Mid-market,Ahmedabad
+46,Mid-market,Ahmedabad
+47,Small business,Kolkata
+48,Small business,Chennai
+49,Mid-market,Delhi
+50,Small business,Ahmedabad
+51,Small business,Mumbai
+52,Small business,Chennai
+53,Mid-market,Bengaluru
+54,Mid-market,Kolkata
+55,Mid-market,Pune
+56,Mid-market,Bengaluru
+57,Small business,Mumbai
+58,Small business,Hyderabad
+59,Small business,Hyderabad
+60,Small business,Kolkata
+61,Mid-market,Delhi
+62,Small business,Ahmedabad
+63,Small business,Chennai
+64,Mid-market,Kolkata
+65,Mid-market,Mumbai
+66,Small business,Bengaluru
+67,Small business,Bengaluru
+68,Small business,Delhi
+69,Small business,Ahmedabad
+70,Small business,Bengaluru
+71,Small business,Delhi
+72,Small business,Bengaluru
+73,Mid-market,Ahmedabad
+74,Small business,Pune
+75,Small business,Kolkata
+76,Small business,Pune
+77,Small business,Pune
+78,Mid-market,Kolkata
+79,Small business,Bengaluru
+80,Mid-market,Kolkata
+81,Mid-market,Pune
+82,Small business,Pune
+83,Mid-market,Chennai
+84,Small business,Kolkata
+85,Small business,Chennai
+86,Small business,Bengaluru
+87,Mid-market,Ahmedabad
+88,Small business,Mumbai
+89,Small business,Bengaluru
+90,Small business,Hyderabad
+91,Small business,Mumbai
+92,Mid-market,Kolkata
+93,Small business,Chennai
+94,Small business,Bengaluru
+95,Small business,Ahmedabad
+96,Mid-market,Hyderabad
+97,Small business,Delhi
+98,Small business,Pune
+99,Small business,Hyderabad
+100,Enterprise,Bengaluru
+101,Enterprise,Kolkata
+102,Mid-market,Chennai
+103,Small business,Pune
+104,Enterprise,Ahmedabad
+105,Mid-market,Hyderabad
+106,Mid-market,Pune
+107,Small business,Delhi
+108,Small business,Mumbai
+109,Small business,Chennai
+110,Enterprise,Kolkata
+111,Small business,Hyderabad
+112,Small business,Delhi
+113,Small business,Kolkata
+114,Mid-market,Kolkata
+115,Small business,Ahmedabad
+116,Mid-market,Delhi
+117,Mid-market,Pune
+118,Mid-market,Hyderabad
+119,Small business,Chennai
+120,Mid-market,Chennai
+121,Mid-market,Bengaluru
+122,Mid-market,Delhi
+123,Small business,Hyderabad
+124,Small business,Ahmedabad
+125,Small business,Kolkata
+126,Small business,Mumbai
+127,Small business,Pune
+128,Small business,Bengaluru
+129,Small business,Pune
+130,Mid-market,Delhi
+131,Small business,Chennai
+132,Enterprise,Pune
+133,Mid-market,Chennai
+134,Small business,Kolkata
+135,Mid-market,Hyderabad
+136,Small business,Ahmedabad
+137,Enterprise,Pune
+138,Small business,Delhi
+139,Mid-market,Kolkata
+140,Small business,Chennai
+141,Small business,Hyderabad
+142,Small business,Mumbai
+143,Enterprise,Bengaluru
+144,Mid-market,Hyderabad
+145,Small business,Mumbai
+146,Small business,Ahmedabad
+147,Small business,Kolkata
+148,Small business,Pune
+149,Small business,Pune
+150,Small business,Hyderabad
+151,Mid-market,Bengaluru
+152,Enterprise,Chennai
+153,Small business,Chennai
+154,Small business,Ahmedabad
+155,Small business,Mumbai
+156,Mid-market,Chennai
+157,Small business,Delhi
+158,Mid-market,Mumbai
+159,Mid-market,Bengaluru
+160,Mid-market,Delhi
+161,Small business,Bengaluru
+162,Enterprise,Bengaluru
+163,Small business,Delhi
+164,Small business,Mumbai
+165,Small business,Hyderabad
+166,Small business,Bengaluru
+167,Mid-market,Delhi
+168,Mid-market,Chennai
+169,Small business,Ahmedabad
+170,Enterprise,Pune
+171,Small business,Ahmedabad
+172,Small business,Delhi
+173,Small business,Chennai
+174,Enterprise,Chennai
+175,Small business,Ahmedabad
+176,Small business,Ahmedabad
+177,Small business,Ahmedabad
+178,Enterprise,Kolkata
+179,Enterprise,Hyderabad
+180,Mid-market,Hyderabad
+181,Enterprise,Ahmedabad
+182,Enterprise,Delhi
+183,Small business,Delhi
+184,Small business,Ahmedabad
+185,Mid-market,Chennai
+186,Mid-market,Mumbai
+187,Small business,Hyderabad
+188,Small business,Delhi
+189,Mid-market,Ahmedabad
+190,Small business,Ahmedabad
+191,Enterprise,Delhi
+192,Small business,Hyderabad
+193,Small business,Ahmedabad
+194,Mid-market,Pune
+195,Small business,Mumbai
+196,Small business,Hyderabad
+197,Mid-market,Hyderabad
+198,Enterprise,Pune
+199,Small business,Bengaluru
+200,Small business,Delhi
+201,Mid-market,Kolkata
+202,Enterprise,Mumbai
+203,Small business,Delhi
+204,Small business,Delhi
+205,Small business,Mumbai
+206,Small business,Mumbai
+207,Small business,Delhi
+208,Mid-market,Kolkata
+209,Small business,Bengaluru
+210,Small business,Delhi
+211,Mid-market,Bengaluru
+212,Mid-market,Hyderabad
+213,Small business,Delhi
+214,Mid-market,Kolkata
+215,Mid-market,Hyderabad
+216,Mid-market,Kolkata
+217,Small business,Pune
+218,Small business,Chennai
+219,Enterprise,Kolkata
+220,Small business,Chennai
+221,Small business,Ahmedabad
+222,Small business,Ahmedabad
+223,Mid-market,Hyderabad
+224,Enterprise,Pune
+225,Small business,Delhi
+226,Enterprise,Kolkata
+227,Small business,Pune
+228,Small business,Ahmedabad
+229,Mid-market,Delhi
+230,Small business,Kolkata
+231,Small business,Chennai
+232,Small business,Mumbai
+233,Enterprise,Mumbai
+234,Mid-market,Hyderabad
+235,Enterprise,Delhi
+236,Mid-market,Bengaluru
+237,Small business,Chennai
+238,Mid-market,Pune
+239,Small business,Delhi
+240,Small business,Ahmedabad
+241,Mid-market,Kolkata
+242,Mid-market,Hyderabad
+243,Small business,Ahmedabad
+244,Small business,Chennai
+245,Mid-market,Mumbai
+246,Mid-market,Bengaluru
+247,Mid-market,Ahmedabad
+248,Small business,Ahmedabad
+249,Small business,Pune
+250,Small business,Bengaluru
+251,Mid-market,Delhi
+252,Mid-market,Bengaluru
+253,Small business,Bengaluru
+254,Small business,Mumbai
+255,Small business,Hyderabad
+256,Mid-market,Bengaluru
+257,Mid-market,Ahmedabad
+258,Small business,Chennai
+259,Small business,Delhi
+260,Mid-market,Hyderabad
+261,Small business,Kolkata
+262,Mid-market,Delhi
+263,Small business,Bengaluru
+264,Small business,Bengaluru
+265,Enterprise,Kolkata
+266,Small business,Bengaluru
+267,Small business,Pune
+268,Small business,Chennai
+269,Small business,Kolkata
+270,Small business,Bengaluru
+271,Small business,Ahmedabad
+272,Small business,Pune
+273,Small business,Chennai
+274,Mid-market,Mumbai
+275,Mid-market,Ahmedabad
+276,Small business,Delhi
+277,Small business,Chennai
+278,Small business,Chennai
+279,Enterprise,Mumbai
+280,Mid-market,Chennai
+281,Small business,Mumbai
+282,Small business,Bengaluru
+283,Small business,Delhi
+284,Small business,Bengaluru
+285,Mid-market,Chennai
+286,Small business,Kolkata
+287,Small business,Mumbai
+288,Small business,Bengaluru
+289,Small business,Bengaluru
+290,Small business,Hyderabad
+291,Mid-market,Delhi
+292,Small business,Chennai
+293,Enterprise,Bengaluru
+294,Small business,Delhi
+295,Mid-market,Chennai
+296,Enterprise,Chennai
+297,Enterprise,Hyderabad
+298,Mid-market,Kolkata
+299,Mid-market,Chennai
+300,Mid-market,Kolkata
+301,Mid-market,Hyderabad
+302,Small business,Delhi
+303,Small business,Mumbai
+304,Small business,Delhi
+305,Mid-market,Hyderabad
+306,Small business,Mumbai
+307,Small business,Ahmedabad
+308,Mid-market,Chennai
+309,Small business,Kolkata
+310,Small business,Pune
+311,Small business,Delhi
+312,Small business,Mumbai
+313,Small business,Pune
+314,Small business,Delhi
+315,Small business,Mumbai
+316,Small business,Ahmedabad
+317,Small business,Chennai
+318,Mid-market,Bengaluru
+319,Small business,Chennai
+320,Enterprise,Chennai
+321,Enterprise,Kolkata
+322,Small business,Pune
+323,Small business,Mumbai
+324,Small business,Mumbai
+325,Mid-market,Hyderabad
+326,Mid-market,Bengaluru
+327,Mid-market,Delhi
+328,Small business,Mumbai
+329,Mid-market,Bengaluru
+330,Small business,Ahmedabad
+331,Mid-market,Bengaluru
+332,Small business,Bengaluru
+333,Mid-market,Ahmedabad
+334,Mid-market,Mumbai
+335,Small business,Kolkata
+336,Mid-market,Bengaluru
+337,Small business,Mumbai
+338,Mid-market,Bengaluru
+339,Small business,Pune
+340,Enterprise,Hyderabad
+341,Small business,Chennai
+342,Enterprise,Mumbai
+343,Mid-market,Bengaluru
+344,Mid-market,Hyderabad
+345,Mid-market,Mumbai
+346,Mid-market,Hyderabad
+347,Enterprise,Pune
+348,Small business,Kolkata
+349,Mid-market,Chennai
+350,Small business,Bengaluru
+351,Mid-market,Delhi
+352,Small business,Kolkata
+353,Small business,Hyderabad
+354,Mid-market,Hyderabad
+355,Small business,Chennai
+356,Small business,Mumbai
+357,Mid-market,Ahmedabad
+358,Mid-market,Kolkata
+359,Small business,Ahmedabad
+360,Mid-market,Kolkata
+361,Enterprise,Delhi
+362,Small business,Delhi
+363,Small business,Mumbai
+364,Small business,Ahmedabad
+365,Mid-market,Hyderabad
+366,Small business,Chennai
+367,Mid-market,Ahmedabad
+368,Mid-market,Hyderabad
+369,Small business,Ahmedabad
+370,Enterprise,Ahmedabad
+371,Mid-market,Bengaluru
+372,Small business,Delhi
+373,Small business,Pune
+374,Small business,Kolkata
+375,Small business,Mumbai
+376,Small business,Delhi
+377,Enterprise,Hyderabad
+378,Small business,Kolkata
+379,Small business,Bengaluru
+380,Mid-market,Hyderabad
+381,Small business,Delhi
+382,Enterprise,Mumbai
+383,Mid-market,Hyderabad
+384,Small business,Chennai
+385,Small business,Pune
+386,Enterprise,Delhi
+387,Mid-market,Kolkata
+388,Enterprise,Bengaluru
+389,Small business,Kolkata
+390,Mid-market,Bengaluru
+391,Mid-market,Pune
+392,Small business,Delhi
+393,Mid-market,Chennai
+394,Mid-market,Bengaluru
+395,Small business,Pune
+396,Small business,Mumbai
+397,Mid-market,Pune
+398,Small business,Pune
+399,Small business,Kolkata
+400,Small business,Pune
+401,Small business,Delhi
+402,Enterprise,Pune
+403,Mid-market,Kolkata
+404,Small business,Delhi
+405,Enterprise,Bengaluru
+406,Enterprise,Ahmedabad
+407,Small business,Mumbai
+408,Mid-market,Hyderabad
+409,Small business,Mumbai
+410,Enterprise,Mumbai
+411,Mid-market,Kolkata
+412,Mid-market,Mumbai
+413,Small business,Pune
+414,Enterprise,Pune
+415,Small business,Bengaluru
+416,Small business,Mumbai
+417,Small business,Kolkata
+418,Mid-market,Hyderabad
+419,Small business,Bengaluru
+420,Enterprise,Ahmedabad
+421,Mid-market,Delhi
+422,Small business,Bengaluru
+423,Small business,Ahmedabad
+424,Small business,Bengaluru
+425,Mid-market,Hyderabad
+426,Mid-market,Ahmedabad
+427,Small business,Hyderabad
+428,Mid-market,Hyderabad
+429,Small business,Chennai
+430,Mid-market,Mumbai
+431,Enterprise,Hyderabad
+432,Mid-market,Ahmedabad
+433,Mid-market,Bengaluru
+434,Mid-market,Ahmedabad
+435,Small business,Chennai
+436,Small business,Hyderabad
+437,Small business,Mumbai
+438,Small business,Hyderabad
+439,Mid-market,Mumbai
+440,Mid-market,Delhi
+441,Mid-market,Pune
+442,Small business,Bengaluru
+443,Mid-market,Chennai
+444,Small business,Hyderabad
+445,Small business,Mumbai
+446,Mid-market,Delhi
+447,Enterprise,Delhi
+448,Mid-market,Pune
+449,Small business,Ahmedabad
+450,Mid-market,Kolkata
+451,Small business,Mumbai
+452,Enterprise,Bengaluru
+453,Mid-market,Bengaluru
+454,Small business,Hyderabad
+455,Small business,Mumbai
+456,Small business,Mumbai
+457,Enterprise,Kolkata
+458,Small business,Kolkata
+459,Mid-market,Kolkata
+460,Mid-market,Delhi
+461,Mid-market,Hyderabad
+462,Small business,Hyderabad
+463,Enterprise,Mumbai
+464,Small business,Hyderabad
+465,Mid-market,Hyderabad
+466,Mid-market,Chennai
+467,Mid-market,Kolkata
+468,Enterprise,Pune
+469,Small business,Hyderabad
+470,Small business,Pune
+471,Small business,Kolkata
+472,Small business,Hyderabad
+473,Small business,Delhi
+474,Small business,Kolkata
+475,Small business,Pune
+476,Small business,Ahmedabad
+477,Small business,Mumbai
+478,Mid-market,Chennai
+479,Mid-market,Ahmedabad
+480,Small business,Hyderabad
+481,Small business,Ahmedabad
+482,Small business,Bengaluru
+483,Mid-market,Bengaluru
+484,Small business,Kolkata
+485,Small business,Delhi
+486,Small business,Hyderabad
+487,Small business,Chennai
+488,Small business,Chennai
+489,Mid-market,Ahmedabad
+490,Small business,Bengaluru
+491,Mid-market,Kolkata
+492,Mid-market,Ahmedabad
+493,Mid-market,Pune
+494,Small business,Chennai
+495,Mid-market,Mumbai
+496,Small business,Pune
+497,Small business,Chennai
+498,Mid-market,Mumbai
+499,Small business,Delhi
+500,Small business,Ahmedabad
+501,Mid-market,Delhi
+502,Enterprise,Mumbai
+503,Enterprise,Pune
+504,Small business,Mumbai
+505,Small business,Ahmedabad
+506,Mid-market,Kolkata
+507,Small business,Ahmedabad
+508,Mid-market,Ahmedabad
+509,Small business,Mumbai
+510,Small business,Mumbai
+511,Small business,Delhi
+512,Mid-market,Chennai
+513,Small business,Ahmedabad
+514,Small business,Pune
+515,Small business,Pune
+516,Small business,Ahmedabad
+517,Small business,Pune
+518,Mid-market,Chennai
+519,Small business,Chennai
+520,Mid-market,Hyderabad
+521,Mid-market,Bengaluru
+522,Small business,Pune
+523,Small business,Pune
+524,Mid-market,Pune
+525,Small business,Hyderabad
+526,Small business,Kolkata
+527,Enterprise,Ahmedabad
+528,Enterprise,Hyderabad
+529,Mid-market,Chennai
+530,Small business,Bengaluru
+531,Mid-market,Kolkata
+532,Mid-market,Ahmedabad
+533,Small business,Pune
+534,Mid-market,Kolkata
+535,Small business,Kolkata
+536,Small business,Kolkata
+537,Small business,Hyderabad
+538,Small business,Bengaluru
+539,Small business,Bengaluru
+540,Mid-market,Mumbai
+541,Enterprise,Chennai
+542,Small business,Pune
+543,Mid-market,Chennai
+544,Enterprise,Bengaluru
+545,Small business,Mumbai
+546,Small business,Ahmedabad
+547,Small business,Ahmedabad
+548,Small business,Chennai
+549,Mid-market,Kolkata
+550,Small business,Pune
+551,Small business,Ahmedabad
+552,Small business,Ahmedabad
+553,Small business,Pune
+554,Enterprise,Chennai
+555,Small business,Pune
+556,Small business,Delhi
+557,Small business,Delhi
+558,Small business,Hyderabad
+559,Mid-market,Hyderabad
+560,Small business,Hyderabad
+561,Small business,Chennai
+562,Small business,Chennai
+563,Mid-market,Bengaluru
+564,Mid-market,Hyderabad
+565,Mid-market,Hyderabad
+566,Mid-market,Ahmedabad
+567,Mid-market,Hyderabad
+568,Small business,Chennai
+569,Small business,Bengaluru
+570,Small business,Mumbai
+571,Small business,Delhi
+572,Mid-market,Chennai
+573,Small business,Delhi
+574,Mid-market,Chennai
+575,Mid-market,Kolkata
+576,Small business,Mumbai
+577,Enterprise,Delhi
+578,Mid-market,Mumbai
+579,Mid-market,Delhi
+580,Small business,Pune
+581,Small business,Bengaluru
+582,Small business,Delhi
+583,Small business,Bengaluru
+584,Small business,Ahmedabad
+585,Enterprise,Pune
+586,Mid-market,Mumbai
+587,Small business,Mumbai
+588,Small business,Bengaluru
+589,Small business,Chennai
+590,Small business,Kolkata
+591,Enterprise,Hyderabad
+592,Small business,Ahmedabad
+593,Small business,Delhi
+594,Mid-market,Delhi
+595,Small business,Chennai
+596,Small business,Mumbai
+597,Mid-market,Ahmedabad
+598,Mid-market,Mumbai
+599,Enterprise,Chennai
+600,Mid-market,Hyderabad

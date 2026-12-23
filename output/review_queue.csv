@@ -1,0 +1,556 @@
+payment_id,paid_at,account_id,merchant_id,method,amount_paise,status,refund_paise,city,segment,category,merchant,period,approved,gross_paise,event_sec,fourth_gap_sec,net_paise,prior_count,typical_paise,repeat_gap_sec,duplicate_flag,spike_flag,burst_flag,flagged,primary_reason
+59780,2026-11-28 15:13:03,204,20,Bank transfer,3454340,Approved,0,Delhi,Small business,Office,Office Cove,2026-11,1,3454340,1795878783,259237,3454340,15,174038,,0,1,0,1,Unusual amount
+59763,2026-11-28 11:16:23,538,41,Corporate card,579950,Approved,0,Bengaluru,Small business,Utilities,IndiFiber,2026-11,1,579950,1795864583,750119,579950,4,323008,37,1,0,0,1,Possible duplicate
+59569,2026-11-26 21:03:28,280,13,Bank transfer,8994770,Approved,0,Chennai,Mid-market,Logistics,Swiftloom,2026-11,1,8994770,1795727008,1225077,8994770,13,579205,,0,1,0,1,Unusual amount
+59444,2026-11-26 09:34:51,580,17,Bank transfer,219903,Approved,0,Pune,Small business,Logistics,Rapid Box,2026-11,1,219903,1795685691,330,219903,5,271658,,0,0,1,1,Rapid attempts
+59413,2026-11-25 17:39:56,261,31,Bank transfer,156453,Approved,0,Kolkata,Small business,Meals,Lunchline,2026-11,1,156453,1795628396,515603,156453,13,90460,81,1,0,0,1,Possible duplicate
+59343,2026-11-25 13:36:39,143,33,UPI,106928,Approved,0,Bengaluru,Enterprise,Meals,Spice Room,2026-11,1,106928,1795613799,136894,106928,15,191841,127,1,0,0,1,Possible duplicate
+59324,2026-11-25 12:17:06,464,18,UPI,259027,Approved,0,Hyderabad,Small business,Logistics,Milepost,2026-11,1,259027,1795609026,330,259027,15,165783,,0,0,1,1,Rapid attempts
+59295,2026-11-25 10:11:13,178,22,Corporate card,3146821,Approved,0,Kolkata,Enterprise,Office,Workbay,2026-11,1,3146821,1795601473,136255,3146821,15,476907,,0,1,0,1,Unusual amount
+59253,2026-11-24 18:47:57,503,19,Bank transfer,352584,Approved,0,Pune,Enterprise,Office,Deskberry,2026-11,1,352584,1795546077,530498,352584,15,797552,212,1,0,0,1,Possible duplicate
+59224,2026-11-24 15:56:26,554,2,UPI,1055180,Approved,0,Chennai,Enterprise,Software,KodeDesk,2026-11,1,1055180,1795535786,99624,1055180,15,1077638,15,1,0,0,1,Possible duplicate
+59207,2026-11-24 14:58:43,403,9,UPI,18686110,Approved,0,Kolkata,Mid-market,Travel,CloudRail,2026-11,1,18686110,1795532323,84835,18686110,15,1048414,,0,1,0,1,Unusual amount
+58967,2026-11-22 15:50:42,360,25,Virtual card,1375604,Approved,0,Kolkata,Mid-market,Advertising,Reachline,2026-11,1,1375604,1795362642,330,1375604,11,719623,,0,0,1,1,Rapid attempts
+58733,2026-11-19 16:36:13,25,20,UPI,4378750,Approved,0,Chennai,Mid-market,Office,Office Cove,2026-11,1,4378750,1795106173,780793,4378750,15,365383,,0,1,0,1,Unusual amount
+58631,2026-11-19 08:09:28,285,3,Corporate card,318869,Approved,0,Chennai,Mid-market,Software,Cirrusly,2026-11,1,318869,1795075768,403085,318869,15,752729,258,1,0,0,1,Possible duplicate
+58548,2026-11-18 14:30:58,160,28,UPI,1526208,Approved,0,Delhi,Mid-market,Advertising,Adstreamz,2026-11,1,1526208,1795012258,1135755,1526208,6,1209117,223,1,0,0,1,Possible duplicate
+58515,2026-11-18 12:24:16,261,10,Bank transfer,3017737,Approved,3017737,Kolkata,Small business,Travel,Tripvista,2026-11,1,3017737,1795004656,697883,0,7,513744,,0,1,0,1,Unusual amount
+58503,2026-11-18 10:48:32,549,8,Bank transfer,5116385,Approved,0,Kolkata,Mid-market,Travel,Route Nine,2026-11,1,5116385,1794998912,697803,5116385,15,1074078,,0,1,0,1,Unusual amount
+58484,2026-11-17 23:06:06,357,2,Corporate card,1457106,Approved,0,Ahmedabad,Mid-market,Software,KodeDesk,2026-11,1,1457106,1794956766,33446,1457106,15,604105,233,1,0,0,1,Possible duplicate
+58301,2026-11-16 15:55:33,13,43,Corporate card,2253556,Approved,0,Chennai,Mid-market,Equipment,Kit Depot,2026-11,1,2253556,1794844533,1103264,2253556,6,1522929,210,1,0,0,1,Possible duplicate
+58263,2026-11-16 13:51:31,168,2,Bank transfer,468569,Approved,0,Chennai,Mid-market,Software,KodeDesk,2026-11,1,468569,1794837091,158615,468569,15,1084773,135,1,0,0,1,Possible duplicate
+58252,2026-11-16 13:14:25,406,28,Virtual card,5352766,Approved,0,Ahmedabad,Enterprise,Advertising,Adstreamz,2026-11,1,5352766,1794834865,419749,5352766,7,1266864,,0,1,0,1,Unusual amount
+58135,2026-11-14 15:24:26,520,37,Corporate card,3590630,Approved,0,Hyderabad,Mid-market,Utilities,Gridway,2026-11,1,3590630,1794669866,794620,3590630,7,486802,,0,1,0,1,Unusual amount
+58095,2026-11-13 19:32:55,485,15,Corporate card,99585,Approved,99585,Delhi,Small business,Logistics,Haulbase,2026-11,1,99585,1794598375,1326339,0,5,297382,34,1,0,0,1,Possible duplicate
+57801,2026-11-11 21:53:49,201,22,Corporate card,187087,Approved,0,Kolkata,Mid-market,Office,Workbay,2026-11,1,187087,1794434029,14722,187087,15,403504,126,1,0,0,1,Possible duplicate
+57631,2026-11-10 17:16:42,518,7,UPI,10357920,Approved,0,Chennai,Mid-market,Travel,Jetway Go,2026-11,1,10357920,1794331002,518573,10357920,15,828720,,0,1,0,1,Unusual amount
+57623,2026-11-10 17:05:56,201,20,UPI,2505470,Approved,0,Kolkata,Mid-market,Office,Office Cove,2026-11,1,2505470,1794330356,273594,2505470,15,264395,,0,1,0,1,Unusual amount
+57619,2026-11-10 16:53:05,143,45,Bank transfer,2509224,Approved,0,Bengaluru,Enterprise,Equipment,Optic Desk,2026-11,1,2509224,1794329585,90643,2509224,10,2703029,88,1,0,0,1,Possible duplicate
+57577,2026-11-10 14:08:41,591,14,Bank transfer,74407,Approved,0,Hyderabad,Enterprise,Logistics,ParcelMint,2026-11,1,74407,1794319721,330,74407,15,560869,,0,0,1,1,Rapid attempts
+57417,2026-11-09 11:37:08,464,41,Corporate card,394968,Approved,0,Hyderabad,Small business,Utilities,IndiFiber,2026-11,1,394968,1794224228,596065,394968,15,192388,171,1,0,0,1,Possible duplicate
+57413,2026-11-09 11:27:02,521,7,UPI,291941,Approved,0,Bengaluru,Mid-market,Travel,Jetway Go,2026-11,1,291941,1794223622,430663,291941,15,775554,45,1,0,0,1,Possible duplicate
+57328,2026-11-07 15:38:36,226,1,Corporate card,1803494,Approved,0,Kolkata,Enterprise,Software,Stacklane,2026-11,1,1803494,1794065916,249577,1803494,15,1088068,105,1,0,0,1,Possible duplicate
+57026,2026-11-04 22:31:55,193,16,UPI,137615,Approved,0,Ahmedabad,Small business,Logistics,Docktrail,2026-11,1,137615,1793831515,805645,137615,15,187826,49,1,0,0,1,Possible duplicate
+56995,2026-11-04 17:17:07,542,3,Virtual card,4533690,Approved,0,Pune,Small business,Software,Cirrusly,2026-11,1,4533690,1793812627,2595128,4533690,10,799757,,0,1,0,1,Unusual amount
+56918,2026-11-04 12:44:10,217,7,UPI,3377770,Approved,0,Pune,Small business,Travel,Jetway Go,2026-11,1,3377770,1793796250,258031,3377770,14,497753,,0,1,0,1,Unusual amount
+56831,2026-11-03 17:24:32,479,37,Corporate card,2575257,Approved,0,Ahmedabad,Mid-market,Utilities,Gridway,2026-11,1,2575257,1793726672,2101365,2575257,9,604187,,0,1,0,1,Unusual amount
+56770,2026-11-03 13:40:00,219,2,Bank transfer,24211000,Approved,0,Kolkata,Enterprise,Software,KodeDesk,2026-11,1,24211000,1793713200,1104028,24211000,15,816830,,0,1,0,1,Unusual amount
+56577,2026-11-02 10:21:21,120,13,Corporate card,3030560,Approved,0,Chennai,Mid-market,Logistics,Swiftloom,2026-11,1,3030560,1793614881,570558,3030560,15,434508,,0,1,0,1,Unusual amount
+56563,2026-11-02 08:14:06,421,14,Virtual card,4299460,Approved,0,Delhi,Mid-market,Logistics,ParcelMint,2026-11,1,4299460,1793607246,933196,4299460,12,722279,,0,1,0,1,Unusual amount
+56325,2026-10-30 08:50:41,348,10,Corporate card,354272,Approved,0,Kolkata,Small business,Travel,Tripvista,2026-10,1,354272,1793350241,2028031,354272,4,567247,82,1,0,0,1,Possible duplicate
+56297,2026-10-29 18:00:54,441,32,Virtual card,48688,Approved,0,Pune,Mid-market,Meals,Bean Yard,2026-10,1,48688,1793296854,205690,48688,15,127106,73,1,0,0,1,Possible duplicate
+56295,2026-10-29 17:57:29,581,4,UPI,337350,Approved,0,Bengaluru,Small business,Software,ModuLab,2026-10,1,337350,1793296649,107489,337350,15,874839,146,1,0,0,1,Possible duplicate
+56211,2026-10-29 12:29:31,447,2,Corporate card,4936722,Approved,0,Delhi,Enterprise,Software,KodeDesk,2026-10,1,4936722,1793276971,510877,4936722,15,1621871,29,1,0,0,1,Possible duplicate
+56196,2026-10-29 11:39:16,295,9,UPI,859142,Approved,0,Chennai,Mid-market,Travel,CloudRail,2026-10,1,859142,1793273956,330706,859142,15,780537,142,1,0,0,1,Possible duplicate
+56054,2026-10-28 13:01:31,141,13,Corporate card,259310,Approved,0,Hyderabad,Small business,Logistics,Swiftloom,2026-10,1,259310,1793192491,330,259310,15,402871,,0,0,1,1,Rapid attempts
+56047,2026-10-28 12:43:37,130,1,Corporate card,737699,Approved,0,Delhi,Mid-market,Software,Stacklane,2026-10,1,737699,1793191417,959090,737699,3,587066,225,1,0,0,1,Possible duplicate
+56044,2026-10-28 12:30:07,201,31,Corporate card,24294,Approved,0,Kolkata,Mid-market,Meals,Lunchline,2026-10,1,24294,1793190607,14324,24294,15,89702,174,1,0,0,1,Possible duplicate
+55905,2026-10-27 11:50:02,450,19,Corporate card,326457,Approved,0,Kolkata,Mid-market,Office,Deskberry,2026-10,1,326457,1793101802,431074,326457,15,320175,140,1,0,0,1,Possible duplicate
+55791,2026-10-26 13:38:22,128,9,UPI,6052780,Approved,0,Bengaluru,Small business,Travel,CloudRail,2026-10,1,6052780,1793021902,1054246,6052780,15,554016,,0,1,0,1,Unusual amount
+55582,2026-10-23 13:59:55,139,20,Corporate card,10923860,Approved,0,Kolkata,Mid-market,Office,Office Cove,2026-10,1,10923860,1792763995,424346,10923860,8,406227,,0,1,0,1,Unusual amount
+55474,2026-10-22 16:47:49,358,37,Corporate card,379218,Approved,0,Kolkata,Mid-market,Utilities,Gridway,2026-10,1,379218,1792687669,330,379218,15,556457,,0,0,1,1,Rapid attempts
+55427,2026-10-22 13:55:07,49,31,Corporate card,98994,Approved,0,Delhi,Mid-market,Meals,Lunchline,2026-10,1,98994,1792677307,10762,98994,15,107230,101,1,0,0,1,Possible duplicate
+55212,2026-10-21 09:28:21,95,7,Corporate card,2686771,Approved,0,Ahmedabad,Small business,Travel,Jetway Go,2026-10,1,2686771,1792574901,7940449,2686771,8,539024,,0,1,0,1,Unusual amount
+55086,2026-10-20 10:50:10,246,1,Corporate card,505296,Approved,0,Bengaluru,Mid-market,Software,Stacklane,2026-10,1,505296,1792493410,340466,505296,11,460801,238,1,0,0,1,Possible duplicate
+54962,2026-10-19 11:23:23,85,1,UPI,72727,Approved,0,Chennai,Small business,Software,Stacklane,2026-10,1,72727,1792409003,867826,72727,15,367091,211,1,0,0,1,Possible duplicate
+54765,2026-10-16 11:55:40,188,15,UPI,323353,Approved,0,Delhi,Small business,Logistics,Haulbase,2026-10,1,323353,1792151740,257227,323353,15,289109,217,1,0,0,1,Possible duplicate
+54658,2026-10-15 12:51:10,7,7,UPI,20293420,Approved,0,Hyderabad,Mid-market,Travel,Jetway Go,2026-10,1,20293420,1792068670,1733921,20293420,9,1282350,,0,1,0,1,Unusual amount
+54657,2026-10-15 12:47:42,226,16,Bank transfer,511612,Approved,0,Kolkata,Enterprise,Logistics,Docktrail,2026-10,1,511612,1792068462,75074,511612,15,744363,135,1,0,0,1,Possible duplicate
+54538,2026-10-14 14:14:32,270,29,Corporate card,3377129,Approved,0,Bengaluru,Small business,Advertising,Brandfield,2026-10,1,3377129,1791987272,3448818,3377129,5,671491,,0,1,0,1,Unusual amount
+53940,2026-10-08 12:59:13,205,11,Corporate card,3672883,Approved,0,Mumbai,Small business,Travel,Aero Cove,2026-10,1,3672883,1791464353,176203,3672883,8,659248,,0,1,0,1,Unusual amount
+53905,2026-10-08 08:05:04,424,9,Bank transfer,2940077,Approved,0,Bengaluru,Small business,Travel,CloudRail,2026-10,1,2940077,1791446704,2387613,2940077,5,508371,,0,1,0,1,Unusual amount
+53849,2026-10-07 14:18:46,398,25,Virtual card,472131,Approved,0,Pune,Small business,Advertising,Reachline,2026-10,1,472131,1791382726,1028577,472131,6,404564,185,1,0,0,1,Possible duplicate
+53758,2026-10-06 17:18:24,417,8,Corporate card,758452,Approved,0,Kolkata,Small business,Travel,Route Nine,2026-10,1,758452,1791307104,355931,758452,13,1470541,225,1,0,0,1,Possible duplicate
+53687,2026-10-06 12:12:38,340,4,Corporate card,4485239,Approved,0,Hyderabad,Enterprise,Software,ModuLab,2026-10,1,4485239,1791288758,1120459,4485239,15,1059810,,0,1,0,1,Unusual amount
+53401,2026-10-02 16:32:57,264,25,Corporate card,6323340,Approved,0,Bengaluru,Small business,Advertising,Reachline,2026-10,1,6323340,1790958777,257146,6323340,13,716951,,0,1,0,1,Unusual amount
+53306,2026-10-02 09:32:21,326,8,UPI,1323613,Approved,0,Bengaluru,Mid-market,Travel,Route Nine,2026-10,1,1323613,1790933541,316633,1323613,15,878086,228,1,0,0,1,Possible duplicate
+53262,2026-10-01 15:52:58,101,40,Bank transfer,673237,Approved,0,Kolkata,Enterprise,Utilities,Flow Works,2026-10,1,673237,1790869978,91033,673237,15,926664,50,1,0,0,1,Possible duplicate
+53255,2026-10-01 15:22:55,117,29,UPI,1672929,Approved,0,Pune,Mid-market,Advertising,Brandfield,2026-10,1,1672929,1790868175,330,1672929,15,1680946,,0,0,1,1,Rapid attempts
+53219,2026-10-01 13:28:47,118,8,Corporate card,11177840,Approved,0,Hyderabad,Mid-market,Travel,Route Nine,2026-10,1,11177840,1790861327,1032304,11177840,15,1316864,,0,1,0,1,Unusual amount
+53198,2026-10-01 11:06:58,527,2,Bank transfer,19867980,Approved,0,Ahmedabad,Enterprise,Software,KodeDesk,2026-10,1,19867980,1790852818,222655,19867980,15,1211155,,0,1,0,1,Unusual amount
+53189,2026-10-01 10:18:21,32,26,Corporate card,1072264,Approved,0,Pune,Enterprise,Advertising,Pixel Arc,2026-10,1,1072264,1790849901,330,1072264,2,3180957,,0,0,1,1,Rapid attempts
+52987,2026-09-29 15:45:13,329,10,Bank transfer,2273139,Approved,0,Bengaluru,Mid-market,Travel,Tripvista,2026-09,1,2273139,1790696713,1031002,2273139,15,1720289,132,1,0,0,1,Possible duplicate
+52755,2026-09-27 11:22:20,184,16,UPI,203586,Approved,0,Ahmedabad,Small business,Logistics,Docktrail,2026-09,1,203586,1790508140,2581521,203586,13,275876,255,1,0,0,1,Possible duplicate
+52740,2026-09-26 15:52:17,161,18,UPI,298422,Approved,0,Bengaluru,Small business,Logistics,Milepost,2026-09,1,298422,1790437937,947231,298422,6,178738,144,1,0,0,1,Possible duplicate
+52732,2026-09-26 14:33:52,421,15,Virtual card,2591258,Approved,0,Delhi,Mid-market,Logistics,Haulbase,2026-09,1,2591258,1790433232,266173,2591258,7,454591,,0,1,0,1,Unusual amount
+52632,2026-09-25 13:54:56,496,13,Corporate card,160250,Approved,0,Pune,Small business,Logistics,Swiftloom,2026-09,1,160250,1790344496,3630035,160250,3,108104,236,1,0,0,1,Possible duplicate
+52520,2026-09-24 15:26:40,17,2,Bank transfer,247437,Approved,0,Hyderabad,Small business,Software,KodeDesk,2026-09,1,247437,1790263600,67175,247437,15,459171,137,1,0,0,1,Possible duplicate
+52484,2026-09-24 12:39:09,65,13,Corporate card,5819340,Approved,5819340,Mumbai,Mid-market,Logistics,Swiftloom,2026-09,1,5819340,1790253549,855199,0,5,405552,,0,1,0,1,Unusual amount
+52445,2026-09-24 07:08:18,600,5,Bank transfer,2812797,Approved,0,Hyderabad,Mid-market,Software,Flux Suite,2026-09,1,2812797,1790233698,1341748,2812797,8,614082,,0,1,0,1,Unusual amount
+52247,2026-09-22 12:57:32,367,1,UPI,5677236,Approved,0,Ahmedabad,Mid-market,Software,Stacklane,2026-09,1,5677236,1790081852,330,5677236,15,1015987,,0,1,1,1,Unusual amount
+52189,2026-09-21 17:54:08,143,18,Bank transfer,718844,Approved,0,Bengaluru,Enterprise,Logistics,Milepost,2026-09,1,718844,1790013248,527478,718844,15,733299,237,1,0,0,1,Possible duplicate
+52149,2026-09-21 15:09:03,182,15,Bank transfer,8165490,Approved,0,Delhi,Enterprise,Logistics,Haulbase,2026-09,1,8165490,1790003343,1645853,8165490,15,424056,,0,1,0,1,Unusual amount
+52024,2026-09-19 14:36:49,339,4,Bank transfer,4681620,Approved,0,Pune,Small business,Software,ModuLab,2026-09,1,4681620,1789828609,6407389,4681620,11,337623,,0,1,0,1,Unusual amount
+51833,2026-09-17 15:54:39,343,9,Corporate card,590019,Approved,0,Bengaluru,Mid-market,Travel,CloudRail,2026-09,1,590019,1789660479,2518899,590019,1,590019,130,1,0,0,1,Possible duplicate
+51796,2026-09-17 12:11:48,73,20,UPI,271971,Approved,0,Ahmedabad,Mid-market,Office,Office Cove,2026-09,1,271971,1789647108,330,271971,15,321584,,0,0,1,1,Rapid attempts
+51770,2026-09-17 09:03:11,238,21,UPI,2722200,Approved,0,Pune,Mid-market,Office,Paper Tide,2026-09,1,2722200,1789635791,159471,2722200,15,472434,,0,1,0,1,Unusual amount
+51687,2026-09-16 14:35:13,537,15,Corporate card,377402,Approved,0,Hyderabad,Small business,Logistics,Haulbase,2026-09,1,377402,1789569313,3004659,377402,15,267648,197,1,0,0,1,Possible duplicate
+51659,2026-09-16 12:57:23,443,15,Virtual card,180595,Approved,0,Chennai,Mid-market,Logistics,Haulbase,2026-09,1,180595,1789563443,98305,180595,15,543463,214,1,0,0,1,Possible duplicate
+51511,2026-09-15 10:08:51,285,8,UPI,4077429,Approved,0,Chennai,Mid-market,Travel,Route Nine,2026-09,1,4077429,1789466931,504955,4077429,15,907827,,0,1,0,1,Unusual amount
+51478,2026-09-14 17:45:20,168,1,UPI,3979807,Approved,0,Chennai,Mid-market,Software,Stacklane,2026-09,1,3979807,1789407920,260500,3979807,15,729196,,0,1,0,1,Unusual amount
+51456,2026-09-14 16:09:04,118,10,Bank transfer,5204212,Approved,0,Hyderabad,Mid-market,Travel,Tripvista,2026-09,1,5204212,1789402144,240948,5204212,15,1206950,,0,1,0,1,Unusual amount
+51336,2026-09-13 11:33:47,394,1,Corporate card,4054780,Approved,0,Bengaluru,Mid-market,Software,Stacklane,2026-09,1,4054780,1789299227,1102887,4054780,15,503065,,0,1,0,1,Unusual amount
+51276,2026-09-11 17:24:11,591,14,UPI,769701,Approved,0,Hyderabad,Enterprise,Logistics,ParcelMint,2026-09,1,769701,1789147451,352733,769701,15,473693,203,1,0,0,1,Possible duplicate
+51140,2026-09-10 16:51:31,424,26,UPI,696352,Approved,0,Bengaluru,Small business,Advertising,Pixel Arc,2026-09,1,696352,1789059091,1298922,696352,9,591364,140,1,0,0,1,Possible duplicate
+50966,2026-09-09 14:05:54,145,39,Corporate card,439766,Approved,0,Mumbai,Small business,Utilities,Netlane,2026-09,1,439766,1788962754,2426549,439766,5,536666,106,1,0,0,1,Possible duplicate
+50963,2026-09-09 13:54:46,285,45,UPI,1487095,Approved,1487095,Chennai,Mid-market,Equipment,Optic Desk,2026-09,1,1487095,1788962086,330,0,11,1366349,,0,0,1,1,Rapid attempts
+50768,2026-09-07 19:03:35,285,1,Virtual card,683225,Approved,0,Chennai,Mid-market,Software,Stacklane,2026-09,1,683225,1788807815,211652,683225,15,685951,264,1,0,0,1,Possible duplicate
+50679,2026-09-07 12:28:43,168,14,UPI,3348390,Approved,0,Chennai,Mid-market,Logistics,ParcelMint,2026-09,1,3348390,1788784123,261245,3348390,15,428836,,0,1,0,1,Unusual amount
+50543,2026-09-04 18:19:07,508,32,Bank transfer,191296,Approved,0,Ahmedabad,Mid-market,Meals,Bean Yard,2026-09,1,191296,1788545947,330,191296,15,150748,,0,0,1,1,Rapid attempts
+50455,2026-09-04 11:43:14,73,4,Corporate card,1004454,Approved,0,Ahmedabad,Mid-market,Software,ModuLab,2026-09,1,1004454,1788522194,691489,1004454,15,607663,110,1,0,0,1,Possible duplicate
+50333,2026-09-03 12:32:36,249,31,Corporate card,177532,Approved,0,Pune,Small business,Meals,Lunchline,2026-09,1,177532,1788438756,248969,177532,11,139564,89,1,0,0,1,Possible duplicate
+50304,2026-09-03 07:51:03,109,3,Corporate card,584939,Approved,0,Chennai,Small business,Software,Cirrusly,2026-09,1,584939,1788421863,1192011,584939,15,295203,124,1,0,0,1,Possible duplicate
+49927,2026-08-31 08:18:42,121,15,Bank transfer,222120,Approved,0,Bengaluru,Mid-market,Logistics,Haulbase,2026-08,1,222120,1788164322,924579,222120,15,656474,250,1,0,0,1,Possible duplicate
+49825,2026-08-28 17:09:07,20,44,Corporate card,12021450,Approved,0,Chennai,Mid-market,Equipment,Circuit Bay,2026-08,1,12021450,1787936947,723735,12021450,15,1704596,,0,1,0,1,Unusual amount
+49733,2026-08-28 09:55:43,583,4,Corporate card,535323,Approved,0,Bengaluru,Small business,Software,ModuLab,2026-08,1,535323,1787910943,330,535323,15,331129,,0,0,1,1,Rapid attempts
+49434,2026-08-25 17:47:17,480,15,Bank transfer,152463,Approved,0,Hyderabad,Small business,Logistics,Haulbase,2026-08,1,152463,1787680037,1205886,152463,4,165765,190,1,0,0,1,Possible duplicate
+49412,2026-08-25 16:08:30,467,21,Corporate card,3952830,Approved,0,Kolkata,Mid-market,Office,Paper Tide,2026-08,1,3952830,1787674110,711856,3952830,6,155078,,0,1,0,1,Unusual amount
+49251,2026-08-24 13:34:19,428,7,Bank transfer,682929,Approved,0,Hyderabad,Mid-market,Travel,Jetway Go,2026-08,1,682929,1787578459,521430,682929,3,2458402,36,1,0,0,1,Possible duplicate
+49199,2026-08-23 23:18:19,417,7,Virtual card,12291130,Approved,0,Kolkata,Small business,Travel,Jetway Go,2026-08,1,12291130,1787527099,471920,12291130,11,551587,,0,1,0,1,Unusual amount
+49186,2026-08-23 15:28:01,226,33,Corporate card,8316020,Approved,0,Kolkata,Enterprise,Meals,Spice Room,2026-08,1,8316020,1787498881,513965,8316020,15,237500,,0,1,0,1,Unusual amount
+49144,2026-08-22 13:19:27,452,25,UPI,1874509,Approved,0,Bengaluru,Enterprise,Advertising,Reachline,2026-08,1,1874509,1787404767,320298,1874509,15,2608048,268,1,0,0,1,Possible duplicate
+49058,2026-08-21 13:27:33,64,9,Bank transfer,10795490,Approved,0,Kolkata,Mid-market,Travel,CloudRail,2026-08,1,10795490,1787318853,1465758,10795490,5,2682130,,0,1,0,1,Unusual amount
+48966,2026-08-20 15:32:19,296,35,Bank transfer,53411,Approved,0,Chennai,Enterprise,Meals,Canteen Co,2026-08,1,53411,1787239939,274657,53411,15,121625,30,1,0,0,1,Possible duplicate
+48938,2026-08-20 14:01:48,578,7,Corporate card,1290421,Approved,0,Mumbai,Mid-market,Travel,Jetway Go,2026-08,1,1290421,1787234508,146591,1290421,15,1039823,213,1,0,0,1,Possible duplicate
+48661,2026-08-18 12:12:59,417,8,Corporate card,1711703,Approved,0,Kolkata,Small business,Travel,Route Nine,2026-08,1,1711703,1787055179,330,1711703,9,395474,,0,0,1,1,Rapid attempts
+48497,2026-08-16 09:01:19,574,10,Corporate card,912697,Approved,0,Chennai,Mid-market,Travel,Tripvista,2026-08,1,912697,1786870879,1102242,912697,15,1384948,265,1,0,0,1,Possible duplicate
+48229,2026-08-12 16:55:02,49,20,Corporate card,4041690,Approved,0,Delhi,Mid-market,Office,Office Cove,2026-08,1,4041690,1786553702,188165,4041690,15,346170,,0,1,0,1,Unusual amount
+48159,2026-08-12 11:42:50,594,43,Virtual card,5837676,Approved,0,Delhi,Mid-market,Equipment,Kit Depot,2026-08,1,5837676,1786534970,79953,5837676,15,1323978,,0,1,0,1,Unusual amount
+48111,2026-08-11 19:14:53,173,4,UPI,324154,Approved,0,Chennai,Small business,Software,ModuLab,2026-08,1,324154,1786475693,1057428,324154,8,233756,202,1,0,0,1,Possible duplicate
+48102,2026-08-11 18:22:11,537,20,UPI,234279,Approved,0,Hyderabad,Small business,Office,Office Cove,2026-08,1,234279,1786472531,1280126,234279,15,348830,144,1,0,0,1,Possible duplicate
+47924,2026-08-10 12:42:02,358,1,Virtual card,6260410,Approved,0,Kolkata,Mid-market,Software,Stacklane,2026-08,1,6260410,1786365722,1020435,6260410,15,610810,,0,1,0,1,Unusual amount
+47886,2026-08-09 18:38:12,238,6,Corporate card,925845,Approved,0,Pune,Mid-market,Software,Nestware,2026-08,1,925845,1786300692,199226,925845,15,641052,168,1,0,0,1,Possible duplicate
+47812,2026-08-07 18:34:53,321,32,Corporate card,280721,Approved,0,Kolkata,Enterprise,Meals,Bean Yard,2026-08,1,280721,1786127693,330,280721,15,153872,,0,0,1,1,Rapid attempts
+47792,2026-08-07 16:36:27,37,9,UPI,835964,Approved,0,Bengaluru,Small business,Travel,CloudRail,2026-08,1,835964,1786120587,1989154,835964,1,835964,200,1,0,0,1,Possible duplicate
+47773,2026-08-07 15:19:45,214,1,Corporate card,555121,Approved,0,Kolkata,Mid-market,Software,Stacklane,2026-08,1,555121,1786115985,602131,555121,3,528038,26,1,0,0,1,Possible duplicate
+47703,2026-08-06 18:54:58,518,9,Bank transfer,834755,Approved,0,Chennai,Mid-market,Travel,CloudRail,2026-08,1,834755,1786042498,870986,834755,15,710339,213,1,0,0,1,Possible duplicate
+47600,2026-08-06 09:44:55,581,3,Corporate card,234256,Approved,0,Bengaluru,Small business,Software,Cirrusly,2026-08,1,234256,1786009495,743871,234256,15,1130023,35,1,0,0,1,Possible duplicate
+47598,2026-08-06 09:29:56,56,9,Corporate card,2526835,Approved,0,Bengaluru,Mid-market,Travel,CloudRail,2026-08,1,2526835,1786008596,838541,2526835,5,565348,,0,1,0,1,Unusual amount
+47509,2026-08-05 13:54:34,403,2,Bank transfer,3323476,Approved,0,Kolkata,Mid-market,Software,KodeDesk,2026-08,1,3323476,1785938074,617539,3323476,15,484428,,0,1,0,1,Unusual amount
+47240,2026-08-03 10:37:47,516,25,UPI,4263222,Approved,0,Ahmedabad,Small business,Advertising,Reachline,2026-08,1,4263222,1785753467,505834,4263222,11,830503,,0,1,0,1,Unusual amount
+47139,2026-07-31 19:31:57,594,48,Bank transfer,1024784,Approved,0,Delhi,Mid-market,Equipment,Gear House,2026-07,1,1024784,1785526317,99837,1024784,15,1379155,188,1,0,0,1,Possible duplicate
+47137,2026-07-31 19:18:39,333,38,Bank transfer,442804,Approved,0,Ahmedabad,Mid-market,Utilities,Wattline,2026-07,1,442804,1785525519,22258,442804,8,400951,157,1,0,0,1,Possible duplicate
+47060,2026-07-31 12:44:44,204,5,Virtual card,5718870,Approved,0,Delhi,Small business,Software,Flux Suite,2026-07,1,5718870,1785501884,251821,5718870,15,682336,,0,1,0,1,Unusual amount
+46983,2026-07-30 15:10:46,495,1,Corporate card,444984,Approved,0,Mumbai,Mid-market,Software,Stacklane,2026-07,1,444984,1785424246,184863,444984,15,544082,140,1,0,0,1,Possible duplicate
+46809,2026-07-29 10:38:00,528,16,Corporate card,3183902,Approved,0,Hyderabad,Enterprise,Logistics,Docktrail,2026-07,1,3183902,1785321480,2138983,3183902,11,772859,,0,1,0,1,Unusual amount
+46618,2026-07-27 14:34:03,521,14,UPI,2952460,Approved,0,Bengaluru,Mid-market,Logistics,ParcelMint,2026-07,1,2952460,1785162843,851714,2952460,15,411634,,0,1,0,1,Unusual amount
+46543,2026-07-26 09:57:07,25,19,Corporate card,193318,Approved,0,Chennai,Mid-market,Office,Deskberry,2026-07,1,193318,1785059827,330,193318,14,401936,,0,0,1,1,Rapid attempts
+46539,2026-07-26 09:09:33,35,2,Corporate card,498307,Approved,0,Pune,Small business,Software,KodeDesk,2026-07,1,498307,1785056973,1196310,498307,11,461045,98,1,0,0,1,Possible duplicate
+46438,2026-07-24 13:13:39,412,1,Corporate card,145197,Approved,0,Mumbai,Mid-market,Software,Stacklane,2026-07,1,145197,1784898819,3199935,145197,12,559424,218,1,0,0,1,Possible duplicate
+46297,2026-07-23 10:50:06,113,7,Corporate card,258107,Approved,0,Kolkata,Small business,Travel,Jetway Go,2026-07,1,258107,1784803806,1191622,258107,13,645667,114,1,0,0,1,Possible duplicate
+46252,2026-07-22 16:28:28,20,43,Corporate card,5566769,Approved,0,Chennai,Mid-market,Equipment,Kit Depot,2026-07,1,5566769,1784737708,109527,5566769,15,1245701,,0,1,0,1,Unusual amount
+46123,2026-07-21 13:37:42,472,2,Corporate card,7631880,Approved,0,Hyderabad,Small business,Software,KodeDesk,2026-07,1,7631880,1784641062,1667176,7631880,12,633000,,0,1,0,1,Unusual amount
+45925,2026-07-19 10:33:19,168,43,UPI,8638120,Approved,0,Chennai,Mid-market,Equipment,Kit Depot,2026-07,1,8638120,1784457199,418188,8638120,15,1627224,,0,1,0,1,Unusual amount
+45844,2026-07-17 15:25:27,188,18,Virtual card,661291,Approved,0,Delhi,Small business,Logistics,Milepost,2026-07,1,661291,1784301927,256622,661291,15,210656,156,1,0,0,1,Possible duplicate
+45547,2026-07-14 22:10:40,298,38,Virtual card,1263664,Approved,0,Kolkata,Mid-market,Utilities,Wattline,2026-07,1,1263664,1784067040,35493,1263664,9,656564,19,1,0,0,1,Possible duplicate
+45383,2026-07-13 15:56:17,58,11,Corporate card,697915,Approved,0,Hyderabad,Small business,Travel,Aero Cove,2026-07,1,697915,1783958177,955656,697915,15,1389807,54,1,0,0,1,Possible duplicate
+45292,2026-07-12 15:27:59,536,2,Virtual card,575149,Approved,0,Kolkata,Small business,Software,KodeDesk,2026-07,1,575149,1783870079,330,575149,14,348376,,0,0,1,1,Rapid attempts
+44972,2026-07-08 22:46:52,524,1,Corporate card,313625,Approved,0,Pune,Mid-market,Software,Stacklane,2026-07,1,313625,1783550812,2259936,313625,9,517213,51,1,0,0,1,Possible duplicate
+44937,2026-07-08 16:21:34,178,25,UPI,9307228,Approved,0,Kolkata,Enterprise,Advertising,Reachline,2026-07,1,9307228,1783527694,521023,9307228,15,2084438,,0,1,0,1,Unusual amount
+44893,2026-07-08 11:05:48,368,38,Corporate card,193364,Approved,0,Hyderabad,Mid-market,Utilities,Wattline,2026-07,1,193364,1783508748,429490,193364,6,392327,100,1,0,0,1,Possible duplicate
+44775,2026-07-07 11:05:35,315,30,Bank transfer,1253085,Approved,0,Mumbai,Small business,Advertising,Sprout Media,2026-07,1,1253085,1783422335,504304,1253085,10,717133,55,1,0,0,1,Possible duplicate
+44611,2026-07-05 17:11:29,362,45,Corporate card,880069,Approved,0,Delhi,Small business,Equipment,Optic Desk,2026-07,1,880069,1783271489,330,880069,12,1060280,,0,0,1,1,Rapid attempts
+44576,2026-07-04 17:22:30,548,2,Bank transfer,184685,Approved,0,Chennai,Small business,Software,KodeDesk,2026-07,1,184685,1783185750,1211943,184685,1,184685,27,1,0,0,1,Possible duplicate
+44436,2026-07-03 09:06:35,109,41,UPI,552754,Approved,0,Chennai,Small business,Utilities,IndiFiber,2026-07,1,552754,1783069595,1460114,552754,9,320035,61,1,0,0,1,Possible duplicate
+44362,2026-07-02 13:56:27,519,16,Corporate card,416069,Approved,0,Chennai,Small business,Logistics,Docktrail,2026-07,1,416069,1783000587,508663,416069,6,359888,202,1,0,0,1,Possible duplicate
+43973,2026-06-28 23:37:16,298,20,Corporate card,107101,Approved,0,Kolkata,Mid-market,Office,Office Cove,2026-06,1,107101,1782689836,199406,107101,14,409520,154,1,0,0,1,Possible duplicate
+43680,2026-06-24 16:41:59,247,14,Bank transfer,2794901,Approved,0,Ahmedabad,Mid-market,Logistics,ParcelMint,2026-06,1,2794901,1782319319,644307,2794901,15,608667,,0,1,0,1,Unusual amount
+43613,2026-06-24 11:02:44,337,28,Virtual card,497378,Approved,0,Mumbai,Small business,Advertising,Adstreamz,2026-06,1,497378,1782298964,1789898,497378,6,765473,78,1,0,0,1,Possible duplicate
+43583,2026-06-23 19:27:02,457,11,UPI,656739,Approved,0,Kolkata,Enterprise,Travel,Aero Cove,2026-06,1,656739,1782242822,607618,656739,6,1325537,180,1,0,0,1,Possible duplicate
+43537,2026-06-23 14:05:41,534,13,Corporate card,598350,Approved,0,Kolkata,Mid-market,Logistics,Swiftloom,2026-06,1,598350,1782223541,1307096,598350,12,381209,252,1,0,0,1,Possible duplicate
+43511,2026-06-23 11:52:54,118,15,UPI,463663,Approved,0,Hyderabad,Mid-market,Logistics,Haulbase,2026-06,1,463663,1782215574,339815,463663,15,467203,221,1,0,0,1,Possible duplicate
+43396,2026-06-22 11:27:05,571,47,UPI,5856211,Approved,0,Delhi,Small business,Equipment,Wire Labs,2026-06,1,5856211,1782127625,1119619,5856211,9,1098895,,0,1,0,1,Unusual amount
+43362,2026-06-21 14:12:36,20,32,Bank transfer,131613,Approved,0,Chennai,Mid-market,Meals,Bean Yard,2026-06,1,131613,1782051156,140392,131613,15,74629,121,1,0,0,1,Possible duplicate
+43321,2026-06-20 11:33:55,108,13,UPI,62197,Approved,0,Mumbai,Small business,Logistics,Swiftloom,2026-06,1,62197,1781955235,936805,62197,11,152107,71,1,0,0,1,Possible duplicate
+43308,2026-06-19 18:22:19,225,47,Corporate card,2207152,Approved,0,Delhi,Small business,Equipment,Wire Labs,2026-06,1,2207152,1781893339,2505678,2207152,2,2539839,267,1,0,0,1,Possible duplicate
+43183,2026-06-18 20:00:34,431,37,Virtual card,1561565,Approved,0,Hyderabad,Enterprise,Utilities,Gridway,2026-06,1,1561565,1781812834,190604,1561565,15,1019598,262,1,0,0,1,Possible duplicate
+42956,2026-06-16 17:21:14,178,11,Bank transfer,10546210,Approved,0,Kolkata,Enterprise,Travel,Aero Cove,2026-06,1,10546210,1781630474,700765,10546210,15,1845829,,0,1,0,1,Unusual amount
+42947,2026-06-16 16:20:04,450,7,UPI,2075258,Approved,0,Kolkata,Mid-market,Travel,Jetway Go,2026-06,1,2075258,1781626804,1213954,2075258,15,1086175,176,1,0,0,1,Possible duplicate
+42889,2026-06-16 12:16:35,321,2,Corporate card,5199057,Approved,0,Kolkata,Enterprise,Software,KodeDesk,2026-06,1,5199057,1781612195,328371,5199057,11,1147786,,0,1,0,1,Unusual amount
+42872,2026-06-16 10:29:34,514,1,Corporate card,451105,Approved,0,Pune,Small business,Software,Stacklane,2026-06,1,451105,1781605774,506211,451105,15,436659,207,1,0,0,1,Possible duplicate
+42839,2026-06-15 16:28:31,112,12,Corporate card,670765,Approved,0,Delhi,Small business,Travel,Flybloom,2026-06,1,670765,1781540911,330,670765,0,,,0,0,1,1,Rapid attempts
+42655,2026-06-12 15:56:35,166,8,Corporate card,3818770,Approved,0,Bengaluru,Small business,Travel,Route Nine,2026-06,1,3818770,1781279795,687092,3818770,8,525929,,0,1,0,1,Unusual amount
+42535,2026-06-11 12:40:25,138,20,Virtual card,620713,Approved,0,Delhi,Small business,Office,Office Cove,2026-06,1,620713,1781181625,330,620713,4,226175,,0,0,1,1,Rapid attempts
+42467,2026-06-10 16:20:49,58,7,UPI,9029850,Approved,0,Hyderabad,Small business,Travel,Jetway Go,2026-06,1,9029850,1781108449,1463640,9029850,14,826294,,0,1,0,1,Unusual amount
+42428,2026-06-10 12:54:40,240,1,UPI,2765520,Approved,0,Ahmedabad,Small business,Software,Stacklane,2026-06,1,2765520,1781096080,1605885,2765520,14,317359,,0,1,0,1,Unusual amount
+42341,2026-06-09 15:15:57,6,9,Corporate card,9074090,Approved,0,Ahmedabad,Enterprise,Travel,CloudRail,2026-06,1,9074090,1781018157,519973,9074090,15,1544721,,0,1,0,1,Unusual amount
+42273,2026-06-09 09:07:13,146,43,Bank transfer,3341967,Approved,0,Ahmedabad,Small business,Equipment,Kit Depot,2026-06,1,3341967,1780996033,507161,3341967,6,652900,,0,1,0,1,Unusual amount
+42191,2026-06-08 10:53:04,443,25,Corporate card,3212554,Approved,0,Chennai,Mid-market,Advertising,Reachline,2026-06,1,3212554,1780915984,74378,3212554,10,2614058,221,1,0,0,1,Possible duplicate
+42157,2026-06-07 14:51:58,321,31,UPI,77699,Approved,0,Kolkata,Enterprise,Meals,Lunchline,2026-06,1,77699,1780843918,330,77699,10,152628,,0,0,1,1,Rapid attempts
+41695,2026-06-02 10:21:55,371,8,Corporate card,6277892,Approved,0,Bengaluru,Mid-market,Travel,Route Nine,2026-06,1,6277892,1780395715,1093986,6277892,15,1052498,,0,1,0,1,Unusual amount
+41686,2026-06-02 09:00:40,262,15,Corporate card,969497,Approved,0,Delhi,Mid-market,Logistics,Haulbase,2026-06,1,969497,1780390840,676838,969497,4,531748,122,1,0,0,1,Possible duplicate
+41669,2026-06-01 20:11:07,178,45,Corporate card,27779820,Approved,0,Kolkata,Enterprise,Equipment,Optic Desk,2026-06,1,27779820,1780344667,461359,27779820,15,3244268,,0,1,0,1,Unusual amount
+41406,2026-05-28 21:29:29,399,21,Corporate card,91435,Approved,0,Kolkata,Small business,Office,Paper Tide,2026-05,1,91435,1780003769,615508,91435,7,139009,79,1,0,0,1,Possible duplicate
+41310,2026-05-28 11:20:13,25,6,Corporate card,3238739,Approved,0,Chennai,Mid-market,Software,Nestware,2026-05,1,3238739,1779967213,485739,3238739,10,735772,,0,1,0,1,Unusual amount
+41205,2026-05-27 12:25:32,71,43,Corporate card,711944,Approved,0,Delhi,Small business,Equipment,Kit Depot,2026-05,1,711944,1779884732,419590,711944,10,1132038,45,1,0,0,1,Possible duplicate
+41191,2026-05-27 11:10:25,182,7,Virtual card,9270600,Approved,0,Delhi,Enterprise,Travel,Jetway Go,2026-05,1,9270600,1779880225,514654,9270600,15,1648851,,0,1,0,1,Unusual amount
+41174,2026-05-26 22:04:37,358,15,UPI,5963780,Approved,0,Kolkata,Mid-market,Logistics,Haulbase,2026-05,1,5963780,1779833077,1830281,5963780,15,221903,,0,1,0,1,Unusual amount
+40752,2026-05-21 16:35:40,146,31,Virtual card,117918,Approved,0,Ahmedabad,Small business,Meals,Lunchline,2026-05,1,117918,1779381340,1239455,117918,15,79714,207,1,0,0,1,Possible duplicate
+40704,2026-05-21 12:12:51,182,26,Bank transfer,4162380,Approved,0,Delhi,Enterprise,Advertising,Pixel Arc,2026-05,1,4162380,1779365571,159635,4162380,7,2234400,130,1,0,0,1,Possible duplicate
+40600,2026-05-20 12:17:30,174,10,Bank transfer,1213021,Approved,0,Chennai,Enterprise,Travel,Tripvista,2026-05,1,1213021,1779279450,330,1213021,15,1734319,,0,0,1,1,Rapid attempts
+40548,2026-05-19 16:52:14,20,18,UPI,240626,Approved,0,Chennai,Mid-market,Logistics,Milepost,2026-05,1,240626,1779209534,519598,240626,15,366674,216,1,0,0,1,Possible duplicate
+40455,2026-05-18 18:59:26,406,40,UPI,24204320,Approved,0,Ahmedabad,Enterprise,Utilities,Flow Works,2026-05,1,24204320,1779130766,618050,24204320,9,632644,,0,1,0,1,Unusual amount
+40435,2026-05-18 16:21:53,403,7,UPI,3304833,Approved,0,Kolkata,Mid-market,Travel,Jetway Go,2026-05,1,3304833,1779121313,609283,3304833,15,787144,,0,1,0,1,Unusual amount
+40388,2026-05-18 12:47:48,581,2,Corporate card,7429880,Approved,0,Bengaluru,Small business,Software,KodeDesk,2026-05,1,7429880,1779108468,1194052,7429880,15,676805,,0,1,0,1,Unusual amount
+40377,2026-05-18 11:24:18,461,6,Corporate card,450131,Approved,0,Hyderabad,Mid-market,Software,Nestware,2026-05,1,450131,1779103458,330,450131,6,714272,,0,0,1,1,Rapid attempts
+40134,2026-05-14 17:26:30,128,15,UPI,249085,Approved,0,Bengaluru,Small business,Logistics,Haulbase,2026-05,1,249085,1778779590,200400,249085,15,240873,184,1,0,0,1,Possible duplicate
+39995,2026-05-13 16:18:56,318,2,Virtual card,413783,Approved,0,Bengaluru,Mid-market,Software,KodeDesk,2026-05,1,413783,1778689136,179939,413783,15,700448,223,1,0,0,1,Possible duplicate
+39820,2026-05-12 11:56:50,39,22,UPI,123224,Approved,0,Delhi,Small business,Office,Workbay,2026-05,1,123224,1778587010,1806724,123224,11,140886,69,1,0,0,1,Possible duplicate
+39704,2026-05-11 11:45:44,17,3,Bank transfer,821038,Approved,0,Hyderabad,Small business,Software,Cirrusly,2026-05,1,821038,1778499944,70511,821038,15,381545,54,1,0,0,1,Possible duplicate
+39663,2026-05-10 15:51:38,242,19,Bank transfer,162929,Approved,0,Hyderabad,Mid-market,Office,Deskberry,2026-05,1,162929,1778428298,186304,162929,1,162929,153,1,0,0,1,Possible duplicate
+39621,2026-05-09 13:56:01,315,10,UPI,9188930,Approved,0,Mumbai,Small business,Travel,Tripvista,2026-05,1,9188930,1778334961,680067,9188930,9,564632,,0,1,0,1,Unusual amount
+39517,2026-05-08 11:25:45,362,25,UPI,2785911,Approved,0,Delhi,Small business,Advertising,Reachline,2026-05,1,2785911,1778239545,237742,2785911,6,661957,,0,1,0,1,Unusual amount
+39474,2026-05-07 17:17:16,186,32,Corporate card,51969,Approved,0,Mumbai,Mid-market,Meals,Bean Yard,2026-05,1,51969,1778174236,106943,51969,2,98908,87,1,0,0,1,Possible duplicate
+39455,2026-05-07 15:46:55,541,2,Bank transfer,310566,Approved,0,Chennai,Enterprise,Software,KodeDesk,2026-05,1,310566,1778168815,330,310566,15,1037389,,0,0,1,1,Rapid attempts
+39389,2026-05-07 11:26:33,330,45,Bank transfer,17891050,Approved,0,Ahmedabad,Small business,Equipment,Optic Desk,2026-05,1,17891050,1778153193,842109,17891050,12,1005718,,0,1,0,1,Unusual amount
+39205,2026-05-05 14:58:30,318,13,Corporate card,313675,Approved,0,Bengaluru,Mid-market,Logistics,Swiftloom,2026-05,1,313675,1777993110,1889728,313675,13,407007,65,1,0,0,1,Possible duplicate
+39068,2026-05-04 14:12:04,452,7,Bank transfer,2986584,Approved,0,Bengaluru,Enterprise,Travel,Jetway Go,2026-05,1,2986584,1777903924,436641,2986584,15,2406162,84,1,0,0,1,Possible duplicate
+38996,2026-05-03 13:27:37,581,4,Corporate card,3970150,Approved,0,Bengaluru,Small business,Software,ModuLab,2026-05,1,3970150,1777814857,511485,3970150,15,461470,,0,1,0,1,Unusual amount
+38916,2026-05-01 17:17:40,174,31,Corporate card,5225430,Approved,0,Chennai,Enterprise,Meals,Lunchline,2026-05,1,5225430,1777655860,1222027,5225430,15,323730,,0,1,0,1,Unusual amount
+38890,2026-05-01 15:03:08,349,40,UPI,128328,Approved,0,Chennai,Mid-market,Utilities,Flow Works,2026-05,1,128328,1777647788,1221250,128328,2,253409,228,1,0,0,1,Possible duplicate
+38771,2026-04-30 15:20:49,164,8,Corporate card,3172129,Approved,0,Mumbai,Small business,Travel,Route Nine,2026-04,1,3172129,1777562449,702643,3172129,7,488837,,0,1,0,1,Unusual amount
+38767,2026-04-30 14:58:29,295,32,Corporate card,187199,Approved,0,Chennai,Mid-market,Meals,Bean Yard,2026-04,1,187199,1777561109,787010,187199,15,144313,149,1,0,0,1,Possible duplicate
+38723,2026-04-30 11:54:59,565,7,Virtual card,954879,Approved,0,Hyderabad,Mid-market,Travel,Jetway Go,2026-04,1,954879,1777550099,3083409,954879,2,780420,46,1,0,0,1,Possible duplicate
+38605,2026-04-29 09:58:55,524,34,Corporate card,69181,Approved,0,Pune,Mid-market,Meals,Mealport,2026-04,1,69181,1777456735,2484317,69181,5,97516,232,1,0,0,1,Possible duplicate
+38537,2026-04-28 12:41:33,178,39,Corporate card,679884,Approved,0,Kolkata,Enterprise,Utilities,Netlane,2026-04,1,679884,1777380093,586099,679884,15,994929,196,1,0,0,1,Possible duplicate
+38369,2026-04-25 20:01:19,497,26,Corporate card,819475,Approved,0,Chennai,Small business,Advertising,Pixel Arc,2026-04,1,819475,1777147279,330,819475,5,668412,,0,0,1,1,Rapid attempts
+38292,2026-04-24 15:22:27,467,41,UPI,2565276,Approved,0,Kolkata,Mid-market,Utilities,IndiFiber,2026-04,1,2565276,1777044147,2236486,2565276,5,626440,,0,1,0,1,Unusual amount
+38164,2026-04-23 15:43:44,367,46,UPI,5162661,Approved,0,Ahmedabad,Mid-market,Equipment,CoreCart,2026-04,1,5162661,1776959024,246969,5162661,8,3461229,188,1,0,0,1,Possible duplicate
+38040,2026-04-22 15:46:55,100,18,Corporate card,281132,Approved,0,Bengaluru,Enterprise,Logistics,Milepost,2026-04,1,281132,1776872815,600354,281132,15,536366,204,1,0,0,1,Possible duplicate
+38011,2026-04-22 12:24:52,391,34,UPI,3218900,Approved,0,Pune,Mid-market,Meals,Mealport,2026-04,1,3218900,1776860692,514764,3218900,5,592934,,0,1,0,1,Unusual amount
+37974,2026-04-21 17:59:01,238,32,Virtual card,68965,Approved,0,Pune,Mid-market,Meals,Bean Yard,2026-04,1,68965,1776794341,82883,68965,15,114116,107,1,0,0,1,Possible duplicate
+37581,2026-04-17 12:07:25,547,6,Corporate card,174713,Approved,174713,Ahmedabad,Small business,Software,Nestware,2026-04,1,174713,1776427645,181194,0,8,424916,235,1,0,0,1,Possible duplicate
+37492,2026-04-16 14:26:36,534,20,Bank transfer,607956,Approved,0,Kolkata,Mid-market,Office,Office Cove,2026-04,1,607956,1776349596,249825,607956,2,458181,130,1,0,0,1,Possible duplicate
+37489,2026-04-16 14:19:21,279,20,Corporate card,2696324,Approved,0,Mumbai,Enterprise,Office,Office Cove,2026-04,1,2696324,1776349161,706406,2696324,9,643490,,0,1,0,1,Unusual amount
+37041,2026-04-12 10:04:09,350,13,Corporate card,298529,Approved,0,Bengaluru,Small business,Logistics,Swiftloom,2026-04,1,298529,1775988249,346029,298529,1,298529,99,1,0,0,1,Possible duplicate
+36658,2026-04-08 11:32:33,121,22,UPI,636349,Approved,0,Bengaluru,Mid-market,Office,Workbay,2026-04,1,636349,1775647953,598585,636349,15,707719,194,1,0,0,1,Possible duplicate
+36511,2026-04-06 20:41:51,168,2,Corporate card,4141756,Approved,0,Chennai,Mid-market,Software,KodeDesk,2026-04,1,4141756,1775508111,208716,4141756,15,746622,,0,1,0,1,Unusual amount
+36287,2026-04-03 16:32:07,508,2,Corporate card,3231826,Approved,0,Ahmedabad,Mid-market,Software,KodeDesk,2026-04,1,3231826,1775233927,1816568,3231826,15,674077,,0,1,0,1,Unusual amount
+36223,2026-04-03 11:11:25,65,4,Corporate card,307649,Approved,0,Mumbai,Mid-market,Software,ModuLab,2026-04,1,307649,1775214685,699066,307649,1,307649,43,1,0,0,1,Possible duplicate
+36163,2026-04-02 15:21:00,45,1,Bank transfer,504657,Approved,0,Ahmedabad,Mid-market,Software,Stacklane,2026-04,1,504657,1775143260,530202,504657,5,653334,89,1,0,0,1,Possible duplicate
+36080,2026-04-01 16:40:19,188,43,Corporate card,991458,Approved,0,Delhi,Small business,Equipment,Kit Depot,2026-04,1,991458,1775061619,330,991458,5,1109112,,0,0,1,1,Rapid attempts
+36019,2026-04-01 12:12:49,544,2,Bank transfer,1717707,Approved,0,Bengaluru,Enterprise,Software,KodeDesk,2026-04,1,1717707,1775045569,172456,1717707,11,1076977,253,1,0,0,1,Possible duplicate
+35998,2026-04-01 09:59:00,219,3,Bank transfer,787132,Approved,0,Kolkata,Enterprise,Software,Cirrusly,2026-04,1,787132,1775037540,330,787132,6,907372,,0,0,1,1,Rapid attempts
+35964,2026-03-31 16:55:11,501,15,Virtual card,318665,Approved,0,Delhi,Mid-market,Logistics,Haulbase,2026-03,1,318665,1774976111,537277,318665,15,378093,171,1,0,0,1,Possible duplicate
+35913,2026-03-31 13:20:49,157,1,Corporate card,622340,Approved,0,Delhi,Small business,Software,Stacklane,2026-03,1,622340,1774963249,330,622340,15,610866,,0,0,1,1,Rapid attempts
+35876,2026-03-31 09:41:22,502,43,Bank transfer,12068589,Approved,0,Mumbai,Enterprise,Equipment,Kit Depot,2026-03,1,12068589,1774950082,424784,12068589,6,2965664,,0,1,0,1,Unusual amount
+35806,2026-03-30 14:59:07,121,32,Corporate card,117171,Approved,0,Bengaluru,Mid-market,Meals,Bean Yard,2026-03,1,117171,1774882747,256986,117171,15,166428,180,1,0,0,1,Possible duplicate
+35797,2026-03-30 14:23:34,85,8,Virtual card,2796351,Approved,0,Chennai,Small business,Travel,Route Nine,2026-03,1,2796351,1774880614,524459,2796351,10,667268,,0,1,0,1,Unusual amount
+35775,2026-03-30 12:44:44,189,2,Corporate card,4231270,Approved,0,Ahmedabad,Mid-market,Software,KodeDesk,2026-03,1,4231270,1774874684,1032781,4231270,15,805481,,0,1,0,1,Unusual amount
+35749,2026-03-30 09:36:10,83,4,UPI,1008293,Approved,0,Chennai,Mid-market,Software,ModuLab,2026-03,1,1008293,1774863370,1965597,1008293,15,2108360,258,1,0,0,1,Possible duplicate
+35741,2026-03-29 18:18:25,444,7,Corporate card,556045,Approved,0,Hyderabad,Small business,Travel,Jetway Go,2026-03,1,556045,1774808305,799594,556045,8,1086043,177,1,0,0,1,Possible duplicate
+35696,2026-03-28 17:26:30,541,8,Bank transfer,5216513,Approved,0,Chennai,Enterprise,Travel,Route Nine,2026-03,1,5216513,1774718790,276858,5216513,10,1106607,,0,1,0,1,Unusual amount
+35668,2026-03-28 11:03:37,540,43,Corporate card,7615762,Approved,0,Mumbai,Mid-market,Equipment,Kit Depot,2026-03,1,7615762,1774695817,768764,7615762,15,1587397,,0,1,0,1,Unusual amount
+35490,2026-03-26 15:06:22,594,1,Bank transfer,570437,Approved,0,Delhi,Mid-market,Software,Stacklane,2026-03,1,570437,1774537582,256604,570437,15,648401,204,1,0,0,1,Possible duplicate
+35423,2026-03-26 09:09:41,554,19,Corporate card,724369,Approved,0,Chennai,Enterprise,Office,Deskberry,2026-03,1,724369,1774516181,505813,724369,15,555256,86,1,0,0,1,Possible duplicate
+35385,2026-03-25 16:49:25,67,4,Corporate card,482413,Approved,0,Bengaluru,Small business,Software,ModuLab,2026-03,1,482413,1774457365,1235057,482413,15,770300,110,1,0,0,1,Possible duplicate
+35277,2026-03-24 17:56:37,165,26,Virtual card,1261422,Approved,0,Hyderabad,Small business,Advertising,Pixel Arc,2026-03,1,1261422,1774374997,1120909,1261422,3,738381,140,1,0,0,1,Possible duplicate
+35007,2026-03-21 09:46:47,224,1,Virtual card,5160316,Approved,0,Pune,Enterprise,Software,Stacklane,2026-03,1,5160316,1774086407,391713,5160316,15,864581,,0,1,0,1,Unusual amount
+34969,2026-03-20 15:55:37,591,48,UPI,21459480,Approved,0,Hyderabad,Enterprise,Equipment,Gear House,2026-03,1,21459480,1774022137,779688,21459480,7,2810440,,0,1,0,1,Unusual amount
+34917,2026-03-20 12:05:41,264,3,UPI,423611,Approved,0,Bengaluru,Small business,Software,Cirrusly,2026-03,1,423611,1774008341,348890,423611,15,492527,125,1,0,0,1,Possible duplicate
+34900,2026-03-20 07:43:16,121,22,Corporate card,2663480,Approved,2663480,Bengaluru,Mid-market,Office,Workbay,2026-03,1,2663480,1773992596,596758,0,15,539906,,0,1,0,1,Unusual amount
+34864,2026-03-19 16:05:12,371,2,Corporate card,11009570,Approved,0,Bengaluru,Mid-market,Software,KodeDesk,2026-03,1,11009570,1773936312,174922,11009570,15,504578,,0,1,0,1,Unusual amount
+34753,2026-03-18 15:26:09,299,21,Corporate card,235798,Approved,0,Chennai,Mid-market,Office,Paper Tide,2026-03,1,235798,1773847569,3541291,235798,1,235798,233,1,0,0,1,Possible duplicate
+34537,2026-03-16 18:39:20,224,26,Bank transfer,1354274,Approved,0,Pune,Enterprise,Advertising,Pixel Arc,2026-03,1,1354274,1773686360,330,1354274,15,3044251,,0,0,1,1,Rapid attempts
+34453,2026-03-16 11:12:44,264,21,Virtual card,341349,Approved,0,Bengaluru,Small business,Office,Paper Tide,2026-03,1,341349,1773659564,334133,341349,8,238574,113,1,0,0,1,Possible duplicate
+34414,2026-03-15 13:28:26,544,5,Bank transfer,3421929,Approved,0,Bengaluru,Enterprise,Software,Flux Suite,2026-03,1,3421929,1773581306,430378,3421929,8,737553,,0,1,0,1,Unusual amount
+34272,2026-03-13 13:04:01,6,19,Corporate card,741582,Approved,0,Ahmedabad,Enterprise,Office,Deskberry,2026-03,1,741582,1773407041,778902,741582,15,637479,143,1,0,0,1,Possible duplicate
+34224,2026-03-12 18:20:43,422,19,Corporate card,173657,Approved,0,Bengaluru,Small business,Office,Deskberry,2026-03,1,173657,1773339643,330,173657,15,174528,,0,0,1,1,Rapid attempts
+34088,2026-03-11 16:16:40,17,1,UPI,318538,Approved,0,Hyderabad,Small business,Software,Stacklane,2026-03,1,318538,1773245800,106327,318538,15,439243,103,1,0,0,1,Possible duplicate
+34049,2026-03-11 14:05:22,320,27,Corporate card,7263551,Approved,0,Chennai,Enterprise,Advertising,Signal Grove,2026-03,1,7263551,1773237922,250843,7263551,7,1739553,,0,1,0,1,Unusual amount
+33626,2026-03-06 15:38:18,153,43,UPI,19746040,Approved,0,Chennai,Small business,Equipment,Kit Depot,2026-03,1,19746040,1772811498,1293597,19746040,10,1237063,,0,1,0,1,Unusual amount
+33612,2026-03-06 14:35:43,142,25,Corporate card,2635927,Approved,0,Mumbai,Small business,Advertising,Reachline,2026-03,1,2635927,1772807743,591037,2635927,8,646431,,0,1,0,1,Unusual amount
+33435,2026-03-04 23:03:30,67,3,Bank transfer,376814,Approved,0,Bengaluru,Small business,Software,Cirrusly,2026-03,1,376814,1772665410,1237979,376814,15,760743,133,1,0,0,1,Possible duplicate
+33214,2026-03-03 12:30:47,49,9,Corporate card,3214811,Approved,0,Delhi,Mid-market,Travel,CloudRail,2026-03,1,3214811,1772541047,344563,3214811,15,764382,,0,1,0,1,Unusual amount
+33077,2026-03-02 10:31:20,381,25,Corporate card,1147512,Approved,0,Delhi,Small business,Advertising,Reachline,2026-03,1,1147512,1772447480,1195554,1147512,3,750466,258,1,0,0,1,Possible duplicate
+32984,2026-02-27 18:26:49,142,13,Virtual card,212573,Approved,0,Mumbai,Small business,Logistics,Swiftloom,2026-02,1,212573,1772216809,192183,212573,15,372815,103,1,0,0,1,Possible duplicate
+32925,2026-02-27 13:21:57,52,27,Corporate card,3856358,Approved,0,Chennai,Small business,Advertising,Signal Grove,2026-02,1,3856358,1772198517,2413301,3856358,7,866583,,0,1,0,1,Unusual amount
+32885,2026-02-27 08:43:50,530,38,Corporate card,502273,Approved,0,Bengaluru,Small business,Utilities,Wattline,2026-02,1,502273,1772181830,330,502273,4,452402,,0,0,1,1,Rapid attempts
+32714,2026-02-25 15:07:20,80,1,Corporate card,2972068,Approved,0,Kolkata,Mid-market,Software,Stacklane,2026-02,1,2972068,1772032040,82843,2972068,15,1225447,253,1,0,0,1,Possible duplicate
+32630,2026-02-24 18:16:41,221,26,Bank transfer,502790,Approved,0,Ahmedabad,Small business,Advertising,Pixel Arc,2026-02,1,502790,1771957001,1048502,502790,3,688211,56,1,0,0,1,Possible duplicate
+32577,2026-02-24 13:36:49,553,30,Virtual card,16109570,Approved,0,Pune,Small business,Advertising,Sprout Media,2026-02,1,16109570,1771940209,1217058,16109570,6,641145,,0,1,0,1,Unusual amount
+32459,2026-02-23 13:05:04,419,13,UPI,296133,Approved,0,Bengaluru,Small business,Logistics,Swiftloom,2026-02,1,296133,1771851904,430345,296133,15,335988,218,1,0,0,1,Possible duplicate
+32346,2026-02-20 17:05:32,17,26,UPI,4305740,Approved,0,Hyderabad,Small business,Advertising,Pixel Arc,2026-02,1,4305740,1771607132,284838,4305740,15,980033,,0,1,0,1,Unusual amount
+32327,2026-02-20 15:32:21,363,7,Bank transfer,1023522,Approved,0,Mumbai,Small business,Travel,Jetway Go,2026-02,1,1023522,1771601541,330,1023522,15,1174578,,0,0,1,1,Rapid attempts
+32320,2026-02-20 15:10:03,513,18,Virtual card,422060,Approved,0,Ahmedabad,Small business,Logistics,Milepost,2026-02,1,422060,1771600203,520384,422060,12,453951,108,1,0,0,1,Possible duplicate
+32148,2026-02-18 21:41:25,256,24,Corporate card,5034560,Approved,0,Bengaluru,Mid-market,Office,Cabinet Co,2026-02,1,5034560,1771450885,1234195,5034560,8,535137,,0,1,0,1,Unusual amount
+32031,2026-02-17 23:18:27,310,29,Corporate card,10344260,Approved,0,Pune,Small business,Advertising,Brandfield,2026-02,1,10344260,1771370307,120718,10344260,15,1256295,,0,1,0,1,Unusual amount
+31892,2026-02-17 09:10:58,204,31,Bank transfer,77486,Approved,0,Delhi,Small business,Meals,Lunchline,2026-02,1,77486,1771319458,145868,77486,15,97884,187,1,0,0,1,Possible duplicate
+31622,2026-02-13 11:04:18,472,7,UPI,3148293,Approved,0,Hyderabad,Small business,Travel,Jetway Go,2026-02,1,3148293,1770980658,854385,3148293,6,542320,,0,1,0,1,Unusual amount
+31446,2026-02-11 15:54:33,594,29,Corporate card,16382920,Approved,0,Delhi,Mid-market,Advertising,Brandfield,2026-02,1,16382920,1770825273,194576,16382920,15,1105699,,0,1,0,1,Unusual amount
+31440,2026-02-11 15:34:36,327,4,UPI,171010,Approved,0,Delhi,Mid-market,Software,ModuLab,2026-02,1,171010,1770824076,18970,171010,15,457769,109,1,0,0,1,Possible duplicate
+31220,2026-02-09 16:01:43,224,3,UPI,991679,Approved,0,Pune,Enterprise,Software,Cirrusly,2026-02,1,991679,1770652903,534105,991679,15,971331,149,1,0,0,1,Possible duplicate
+31058,2026-02-06 17:14:17,441,14,Corporate card,394293,Approved,0,Pune,Mid-market,Logistics,ParcelMint,2026-02,1,394293,1770398057,1995735,394293,10,427840,246,1,0,0,1,Possible duplicate
+31054,2026-02-06 16:51:53,549,43,Corporate card,2700190,Approved,0,Kolkata,Mid-market,Equipment,Kit Depot,2026-02,1,2700190,1770396713,187029,2700190,9,1740227,109,1,0,0,1,Possible duplicate
+31038,2026-02-06 15:43:04,383,9,UPI,1226775,Approved,0,Hyderabad,Mid-market,Travel,CloudRail,2026-02,1,1226775,1770392584,169945,1226775,13,1263916,210,1,0,0,1,Possible duplicate
+30819,2026-02-04 16:56:13,5,21,Corporate card,315932,Approved,0,Pune,Small business,Office,Paper Tide,2026-02,1,315932,1770224173,348139,315932,15,226605,203,1,0,0,1,Possible duplicate
+30799,2026-02-04 15:38:56,442,7,Corporate card,8602890,Approved,0,Bengaluru,Small business,Travel,Jetway Go,2026-02,1,8602890,1770219536,3484068,8602890,8,781009,,0,1,0,1,Unusual amount
+30701,2026-02-03 17:06:22,200,11,Corporate card,835793,Approved,0,Delhi,Small business,Travel,Aero Cove,2026-02,1,835793,1770138382,2177300,835793,8,902410,142,1,0,0,1,Possible duplicate
+30665,2026-02-03 14:26:30,405,35,Virtual card,49637,Approved,0,Bengaluru,Enterprise,Meals,Canteen Co,2026-02,1,49637,1770128790,330,49637,15,313869,,0,0,1,1,Rapid attempts
+30644,2026-02-03 12:46:21,452,21,Bank transfer,3136440,Approved,0,Bengaluru,Enterprise,Office,Paper Tide,2026-02,1,3136440,1770122781,610977,3136440,15,748065,,0,1,0,1,Unusual amount
+30393,2026-01-30 15:19:36,240,14,Corporate card,147059,Approved,0,Ahmedabad,Small business,Logistics,ParcelMint,2026-01,1,147059,1769786376,265735,147059,4,208495,148,1,0,0,1,Possible duplicate
+30385,2026-01-30 14:52:15,444,48,UPI,929823,Approved,0,Hyderabad,Small business,Equipment,Gear House,2026-01,1,929823,1769784735,1192675,929823,5,1817284,180,1,0,0,1,Possible duplicate
+29939,2026-01-26 12:34:33,326,9,Corporate card,855572,Approved,0,Bengaluru,Mid-market,Travel,CloudRail,2026-01,1,855572,1769430873,330,855572,15,878239,,0,0,1,1,Rapid attempts
+29443,2026-01-19 17:37:42,443,27,Corporate card,9738940,Approved,0,Chennai,Mid-market,Advertising,Signal Grove,2026-01,1,9738940,1768844262,371145,9738940,6,1173470,,0,1,0,1,Unusual amount
+29400,2026-01-19 12:52:41,204,2,UPI,5096740,Approved,0,Delhi,Small business,Software,KodeDesk,2026-01,1,5096740,1768827161,1128060,5096740,15,394300,,0,1,0,1,Unusual amount
+29274,2026-01-16 14:54:23,7,31,Corporate card,179957,Approved,0,Hyderabad,Mid-market,Meals,Lunchline,2026-01,1,179957,1768575263,953731,179957,6,205515,36,1,0,0,1,Possible duplicate
+29147,2026-01-15 13:40:03,492,3,Virtual card,4537710,Approved,0,Ahmedabad,Mid-market,Software,Cirrusly,2026-01,1,4537710,1768484403,1109570,4537710,15,698335,,0,1,0,1,Unusual amount
+29030,2026-01-13 19:30:44,468,31,UPI,56437,Approved,0,Pune,Enterprise,Meals,Lunchline,2026-01,1,56437,1768332644,1666132,56437,4,158094,155,1,0,0,1,Possible duplicate
+28966,2026-01-13 11:59:26,265,1,Corporate card,218687,Approved,0,Kolkata,Enterprise,Software,Stacklane,2026-01,1,218687,1768305566,72844,218687,15,572865,155,1,0,0,1,Possible duplicate
+28938,2026-01-13 07:13:01,390,14,Corporate card,329236,Approved,0,Bengaluru,Mid-market,Logistics,ParcelMint,2026-01,1,329236,1768288381,1080134,329236,11,315041,137,1,0,0,1,Possible duplicate
+28932,2026-01-12 20:13:47,5,46,Corporate card,3031094,Approved,0,Pune,Small business,Equipment,CoreCart,2026-01,1,3031094,1768248827,1857213,3031094,5,738332,,0,1,0,1,Unusual amount
+28862,2026-01-12 13:13:16,592,40,Corporate card,359822,Approved,0,Ahmedabad,Small business,Utilities,Flow Works,2026-01,1,359822,1768223596,330,359822,4,250633,,0,0,1,1,Rapid attempts
+28805,2026-01-11 11:56:42,247,20,Bank transfer,1017336,Approved,0,Ahmedabad,Mid-market,Office,Office Cove,2026-01,1,1017336,1768132602,1437771,1017336,10,676579,154,1,0,0,1,Possible duplicate
+28662,2026-01-09 08:10:08,50,20,Corporate card,619172,Approved,0,Ahmedabad,Small business,Office,Office Cove,2026-01,1,619172,1767946208,1871932,619172,10,261047,30,1,0,0,1,Possible duplicate
+28612,2026-01-08 14:54:43,330,12,Bank transfer,3436625,Approved,0,Ahmedabad,Small business,Travel,Flybloom,2026-01,1,3436625,1767884083,1376628,3436625,15,786701,,0,1,0,1,Unusual amount
+28530,2026-01-07 16:37:30,250,25,Virtual card,650668,Approved,0,Bengaluru,Small business,Advertising,Reachline,2026-01,1,650668,1767803850,684002,650668,3,767377,163,1,0,0,1,Possible duplicate
+28376,2026-01-06 09:58:13,27,31,Corporate card,103208,Approved,0,Bengaluru,Small business,Meals,Lunchline,2026-01,1,103208,1767693493,341627,103208,13,111820,170,1,0,0,1,Possible duplicate
+28338,2026-01-05 16:29:42,459,14,Corporate card,254082,Approved,0,Kolkata,Mid-market,Logistics,ParcelMint,2026-01,1,254082,1767630582,1815726,254082,11,347182,176,1,0,0,1,Possible duplicate
+28181,2026-01-02 14:28:00,429,20,Bank transfer,77320,Approved,0,Chennai,Small business,Office,Office Cove,2026-01,1,77320,1767364080,330,77320,0,,,0,0,1,1,Rapid attempts
+28168,2026-01-02 13:26:46,382,16,Corporate card,7253570,Approved,0,Mumbai,Enterprise,Logistics,Docktrail,2026-01,1,7253570,1767360406,606033,7253570,15,764232,,0,1,0,1,Unusual amount
+28060,2026-01-01 12:47:41,170,7,Bank transfer,1804057,Approved,1804057,Pune,Enterprise,Travel,Jetway Go,2026-01,1,1804057,1767271661,161873,0,15,1963161,260,1,0,0,1,Possible duplicate
+27812,2025-12-29 15:50:49,599,25,Virtual card,1129221,Approved,0,Chennai,Enterprise,Advertising,Reachline,2025-12,1,1129221,1767023449,349769,1129221,10,2027582,105,1,0,0,1,Possible duplicate
+27688,2025-12-26 17:33:49,594,26,Corporate card,604483,Approved,0,Delhi,Mid-market,Advertising,Pixel Arc,2025-12,1,604483,1766770429,97244,604483,15,1058684,91,1,0,0,1,Possible duplicate
+27664,2025-12-26 15:25:55,113,14,Virtual card,3619610,Approved,0,Kolkata,Small business,Logistics,ParcelMint,2025-12,1,3619610,1766762755,1109370,3619610,9,169933,,0,1,0,1,Unusual amount
+27457,2025-12-24 13:19:40,511,17,Corporate card,127459,Approved,0,Delhi,Small business,Logistics,Rapid Box,2025-12,1,127459,1766582380,4227041,127459,10,739823,175,1,0,0,1,Possible duplicate
+27393,2025-12-23 16:56:01,491,1,UPI,3484866,Approved,0,Kolkata,Mid-market,Software,Stacklane,2025-12,1,3484866,1766508961,92510,3484866,15,613323,,0,1,0,1,Unusual amount
+27285,2025-12-22 16:22:28,257,31,Virtual card,57701,Approved,0,Ahmedabad,Mid-market,Meals,Lunchline,2025-12,1,57701,1766420548,2238920,57701,3,213009,138,1,0,0,1,Possible duplicate
+27191,2025-12-21 07:37:30,358,43,UPI,2274301,Approved,0,Kolkata,Mid-market,Equipment,Kit Depot,2025-12,1,2274301,1766302650,422595,2274301,1,2274301,128,1,0,0,1,Possible duplicate
+26850,2025-12-16 15:44:13,75,2,Virtual card,672041,Approved,0,Kolkata,Small business,Software,KodeDesk,2025-12,1,672041,1765899853,330,672041,15,326531,,0,0,1,1,Rapid attempts
+26732,2025-12-15 13:09:31,564,19,UPI,4474820,Approved,0,Hyderabad,Mid-market,Office,Deskberry,2025-12,1,4474820,1765804171,1715503,4474820,15,649294,,0,1,0,1,Unusual amount
+26674,2025-12-13 17:45:23,224,9,Corporate card,16257670,Approved,0,Pune,Enterprise,Travel,CloudRail,2025-12,1,16257670,1765647923,792024,16257670,15,1879972,,0,1,0,1,Unusual amount
+26658,2025-12-13 11:08:32,67,44,Corporate card,2305779,Approved,0,Bengaluru,Small business,Equipment,Circuit Bay,2025-12,1,2305779,1765624112,753523,2305779,8,1449889,196,1,0,0,1,Possible duplicate
+26625,2025-12-12 15:53:44,12,8,UPI,963411,Approved,0,Kolkata,Enterprise,Travel,Route Nine,2025-12,1,963411,1765554824,330,963411,11,1404213,,0,0,1,1,Rapid attempts
+26259,2025-12-08 15:07:11,23,10,Corporate card,1032697,Approved,0,Ahmedabad,Enterprise,Travel,Tripvista,2025-12,1,1032697,1765206431,330,1032697,15,1894019,,0,0,1,1,Rapid attempts
+26181,2025-12-07 14:34:56,502,15,Corporate card,546185,Approved,0,Mumbai,Enterprise,Logistics,Haulbase,2025-12,1,546185,1765118096,1038202,546185,12,491236,247,1,0,0,1,Possible duplicate
+26068,2025-12-05 13:11:22,543,40,Corporate card,305687,Approved,0,Chennai,Mid-market,Utilities,Flow Works,2025-12,1,305687,1764940282,946725,305687,6,524199,43,1,0,0,1,Possible duplicate
+25920,2025-12-03 16:58:03,92,11,Virtual card,978889,Approved,0,Kolkata,Mid-market,Travel,Aero Cove,2025-12,1,978889,1764781083,1059618,978889,3,1035526,212,1,0,0,1,Possible duplicate
+25819,2025-12-02 15:40:30,452,19,Corporate card,972548,Approved,0,Bengaluru,Enterprise,Office,Deskberry,2025-12,1,972548,1764690030,606774,972548,7,760264,77,1,0,0,1,Possible duplicate
+25809,2025-12-02 14:20:22,116,31,Bank transfer,109423,Approved,0,Delhi,Mid-market,Meals,Lunchline,2025-12,1,109423,1764685222,2847698,109423,3,170749,24,1,0,0,1,Possible duplicate
+25747,2025-12-01 17:23:56,474,13,Corporate card,286881,Approved,0,Kolkata,Small business,Logistics,Swiftloom,2025-12,1,286881,1764609836,1135824,286881,15,293980,91,1,0,0,1,Possible duplicate
+25720,2025-12-01 15:15:37,379,14,UPI,3239640,Approved,0,Bengaluru,Small business,Logistics,ParcelMint,2025-12,1,3239640,1764602137,969257,3239640,8,449474,,0,1,0,1,Unusual amount
+25646,2025-11-30 14:46:35,142,34,Corporate card,34571,Approved,34571,Mumbai,Small business,Meals,Mealport,2025-11,1,34571,1764513995,1383068,0,11,77063,208,1,0,0,1,Possible duplicate
+25617,2025-11-29 12:16:31,367,2,UPI,3893260,Approved,0,Ahmedabad,Mid-market,Software,KodeDesk,2025-11,1,3893260,1764418591,329328,3893260,15,775036,,0,1,0,1,Unusual amount
+25485,2025-11-28 09:53:50,117,10,Bank transfer,809587,Approved,809587,Pune,Mid-market,Travel,Tripvista,2025-11,1,809587,1764323630,252292,0,13,877184,179,1,0,0,1,Possible duplicate
+25309,2025-11-26 14:32:35,83,6,UPI,10209090,Approved,0,Chennai,Mid-market,Software,Nestware,2025-11,1,10209090,1764167555,1644630,10209090,15,1302127,,0,1,0,1,Unusual amount
+25273,2025-11-26 12:07:25,407,10,Corporate card,668041,Approved,0,Mumbai,Small business,Travel,Tripvista,2025-11,1,668041,1764158845,169887,668041,9,808770,24,1,0,0,1,Possible duplicate
+25135,2025-11-25 10:01:03,379,1,Corporate card,3053708,Approved,0,Bengaluru,Small business,Software,Stacklane,2025-11,1,3053708,1764064863,604432,3053708,5,447096,,0,1,0,1,Unusual amount
+25120,2025-11-24 22:28:28,178,40,Corporate card,529996,Approved,0,Kolkata,Enterprise,Utilities,Flow Works,2025-11,1,529996,1764023308,214449,529996,15,964379,223,1,0,0,1,Possible duplicate
+25100,2025-11-24 17:30:15,553,19,UPI,418227,Approved,0,Pune,Small business,Office,Deskberry,2025-11,1,418227,1764005415,859323,418227,1,418227,209,1,0,0,1,Possible duplicate
+25083,2025-11-24 16:37:25,146,2,UPI,263165,Approved,0,Ahmedabad,Small business,Software,KodeDesk,2025-11,1,263165,1764002245,7769,263165,15,424618,232,1,0,0,1,Possible duplicate
+25021,2025-11-24 10:39:42,306,3,Corporate card,1338871,Approved,0,Mumbai,Small business,Software,Cirrusly,2025-11,1,1338871,1763980782,518789,1338871,8,678532,230,1,0,0,1,Possible duplicate
+24705,2025-11-19 19:55:05,230,5,Corporate card,300803,Approved,0,Kolkata,Small business,Software,Flux Suite,2025-11,1,300803,1763582105,444980,300803,15,249401,199,1,0,0,1,Possible duplicate
+24630,2025-11-19 11:54:34,414,8,Virtual card,4039837,Approved,0,Pune,Enterprise,Travel,Route Nine,2025-11,1,4039837,1763553274,672425,4039837,9,2196871,86,1,0,0,1,Possible duplicate
+24591,2025-11-18 17:22:52,540,1,Corporate card,7354630,Approved,0,Mumbai,Mid-market,Software,Stacklane,2025-11,1,7354630,1763486572,18239,7354630,15,864169,,0,1,0,1,Unusual amount
+24118,2025-11-13 14:51:47,407,8,Corporate card,2532245,Approved,0,Mumbai,Small business,Travel,Route Nine,2025-11,1,2532245,1763045507,1902238,2532245,7,582663,,0,1,0,1,Unusual amount
+24071,2025-11-13 10:56:37,75,44,Bank transfer,739071,Approved,0,Kolkata,Small business,Equipment,Circuit Bay,2025-11,1,739071,1763031397,330,739071,6,974815,,0,0,1,1,Rapid attempts
+24043,2025-11-12 21:26:22,447,45,Corporate card,2057981,Approved,0,Delhi,Enterprise,Equipment,Optic Desk,2025-11,1,2057981,1762982782,330,2057981,4,2976691,,0,0,1,1,Rapid attempts
+23931,2025-11-12 09:13:21,540,2,Corporate card,3450130,Approved,0,Mumbai,Mid-market,Software,KodeDesk,2025-11,1,3450130,1762938801,172341,3450130,15,755194,,0,1,0,1,Unusual amount
+23853,2025-11-11 13:31:48,357,8,Corporate card,650910,Approved,0,Ahmedabad,Mid-market,Travel,Route Nine,2025-11,1,650910,1762867908,330,650910,11,831553,,0,0,1,1,Rapid attempts
+23776,2025-11-10 16:13:26,483,8,Bank transfer,1207581,Approved,0,Bengaluru,Mid-market,Travel,Route Nine,2025-11,1,1207581,1762791206,3008899,1207581,4,869499,260,1,0,0,1,Possible duplicate
+23570,2025-11-07 13:30:11,414,2,Corporate card,8166546,Approved,0,Pune,Enterprise,Software,KodeDesk,2025-11,1,8166546,1762522211,1205787,8166546,6,927397,,0,1,0,1,Unusual amount
+23490,2025-11-06 16:41:15,550,3,UPI,2586440,Approved,0,Pune,Small business,Software,Cirrusly,2025-11,1,2586440,1762447275,2065296,2586440,8,398486,,0,1,0,1,Unusual amount
+23431,2025-11-06 13:01:16,53,43,UPI,2916980,Approved,0,Bengaluru,Mid-market,Equipment,Kit Depot,2025-11,1,2916980,1762434076,591515,2916980,7,1608217,214,1,0,0,1,Possible duplicate
+23410,2025-11-06 11:03:37,501,1,UPI,11956580,Approved,0,Delhi,Mid-market,Software,Stacklane,2025-11,1,11956580,1762427017,1897035,11956580,15,932577,,0,1,0,1,Unusual amount
+23385,2025-11-05 20:11:12,208,16,Virtual card,525605,Approved,0,Kolkata,Mid-market,Logistics,Docktrail,2025-11,1,525605,1762373472,537403,525605,12,315968,74,1,0,0,1,Possible duplicate
+23339,2025-11-05 15:19:19,465,27,UPI,1440221,Approved,0,Hyderabad,Mid-market,Advertising,Signal Grove,2025-11,1,1440221,1762355959,424736,1440221,9,4458829,265,1,0,0,1,Possible duplicate
+23311,2025-11-05 13:31:36,521,4,Bank transfer,2872509,Approved,0,Bengaluru,Mid-market,Software,ModuLab,2025-11,1,2872509,1762349496,513697,2872509,15,654079,,0,1,0,1,Unusual amount
+23110,2025-11-03 16:03:22,179,9,UPI,5101681,Approved,0,Hyderabad,Enterprise,Travel,CloudRail,2025-11,1,5101681,1762185802,878884,5101681,12,1226884,,0,1,0,1,Unusual amount
+22771,2025-10-30 12:10:21,237,26,Corporate card,1374240,Approved,0,Chennai,Small business,Advertising,Pixel Arc,2025-10,1,1374240,1761826221,1476293,1374240,2,1652988,16,1,0,0,1,Possible duplicate
+22762,2025-10-30 11:33:37,295,1,Bank transfer,3835590,Approved,0,Chennai,Mid-market,Software,Stacklane,2025-10,1,3835590,1761824017,523076,3835590,15,520256,,0,1,0,1,Unusual amount
+22516,2025-10-27 16:01:35,554,25,Corporate card,8219526,Approved,0,Chennai,Enterprise,Advertising,Reachline,2025-10,1,8219526,1761580895,437396,8219526,5,1486213,,0,1,0,1,Unusual amount
+22419,2025-10-26 05:42:30,46,11,Corporate card,1397638,Approved,0,Ahmedabad,Mid-market,Travel,Aero Cove,2025-10,1,1397638,1761457350,330,1397638,3,738851,,0,0,1,1,Rapid attempts
+22241,2025-10-23 14:48:45,17,1,Corporate card,1034527,Approved,0,Hyderabad,Small business,Software,Stacklane,2025-10,1,1034527,1761230925,256295,1034527,15,484455,75,1,0,0,1,Possible duplicate
+22033,2025-10-21 15:49:59,1,2,Bank transfer,2849506,Approved,0,Ahmedabad,Mid-market,Software,KodeDesk,2025-10,1,2849506,1761061799,1044054,2849506,15,580630,,0,1,0,1,Unusual amount
+21925,2025-10-20 15:08:58,85,4,Corporate card,321815,Approved,0,Chennai,Small business,Software,ModuLab,2025-10,1,321815,1760972938,330,321815,13,499825,,0,0,1,1,Rapid attempts
+21644,2025-10-16 11:16:38,377,27,Corporate card,6362080,Approved,0,Hyderabad,Enterprise,Advertising,Signal Grove,2025-10,1,6362080,1760613398,1361885,6362080,8,1454347,,0,1,0,1,Unusual amount
+21600,2025-10-15 16:24:22,540,3,Corporate card,501694,Approved,0,Mumbai,Mid-market,Software,Cirrusly,2025-10,1,501694,1760545462,81434,501694,15,808286,204,1,0,0,1,Possible duplicate
+21598,2025-10-15 16:19:28,108,7,UPI,453976,Approved,0,Mumbai,Small business,Travel,Jetway Go,2025-10,1,453976,1760545168,1737198,453976,8,653956,237,1,0,0,1,Possible duplicate
+21558,2025-10-15 12:59:30,94,8,Corporate card,1419403,Approved,0,Bengaluru,Small business,Travel,Route Nine,2025-10,1,1419403,1760533170,,1419403,1,1419403,145,1,0,0,1,Possible duplicate
+21174,2025-10-10 09:41:19,414,21,Corporate card,2671630,Approved,0,Pune,Enterprise,Office,Paper Tide,2025-10,1,2671630,1760089279,1811605,2671630,7,475708,,0,1,0,1,Unusual amount
+21037,2025-10-08 16:24:41,596,18,Corporate card,133989,Approved,0,Mumbai,Small business,Logistics,Milepost,2025-10,1,133989,1759940681,524751,133989,3,145673,196,1,0,0,1,Possible duplicate
+21023,2025-10-08 15:02:58,594,14,Bank transfer,160326,Approved,0,Delhi,Mid-market,Logistics,ParcelMint,2025-10,1,160326,1759935778,87798,160326,15,373613,70,1,0,0,1,Possible duplicate
+20908,2025-10-07 15:12:30,146,3,Corporate card,491982,Approved,0,Ahmedabad,Small business,Software,Cirrusly,2025-10,1,491982,1759849950,330,491982,15,375681,,0,0,1,1,Rapid attempts
+20838,2025-10-07 01:20:34,508,26,Bank transfer,3459958,Approved,0,Ahmedabad,Mid-market,Advertising,Pixel Arc,2025-10,1,3459958,1759800034,1150565,3459958,6,1479557,221,1,0,0,1,Possible duplicate
+20830,2025-10-06 19:01:48,23,9,Bank transfer,7945784,Approved,0,Ahmedabad,Enterprise,Travel,CloudRail,2025-10,1,7945784,1759777308,541825,7945784,15,1439209,,0,1,0,1,Unusual amount
+20708,2025-10-04 14:46:12,347,3,Bank transfer,6144050,Approved,0,Pune,Enterprise,Software,Cirrusly,2025-10,1,6144050,1759589172,426146,6144050,15,855804,,0,1,0,1,Unusual amount
+20642,2025-10-03 14:35:44,392,32,Corporate card,52990,Approved,0,Delhi,Small business,Meals,Bean Yard,2025-10,1,52990,1759502144,1300575,52990,9,132750,31,1,0,0,1,Possible duplicate
+20629,2025-10-03 14:00:57,345,37,UPI,392487,Approved,0,Mumbai,Mid-market,Utilities,Gridway,2025-10,1,392487,1759500057,760370,392487,7,438526,60,1,0,0,1,Possible duplicate
+20569,2025-10-02 17:07:38,77,7,Corporate card,707964,Approved,0,Pune,Small business,Travel,Jetway Go,2025-10,1,707964,1759424858,854216,707964,7,871647,65,1,0,0,1,Possible duplicate
+20513,2025-10-02 12:28:52,474,2,Corporate card,273659,Approved,0,Kolkata,Small business,Software,KodeDesk,2025-10,1,273659,1759408132,689804,273659,15,491991,97,1,0,0,1,Possible duplicate
+20504,2025-10-02 12:05:52,121,35,Corporate card,191956,Approved,0,Bengaluru,Mid-market,Meals,Canteen Co,2025-10,1,191956,1759406752,681246,191956,14,151417,260,1,0,0,1,Possible duplicate
+20483,2025-10-02 08:34:52,394,9,Corporate card,4574271,Approved,0,Bengaluru,Mid-market,Travel,CloudRail,2025-10,1,4574271,1759394092,1431156,4574271,9,627810,,0,1,0,1,Unusual amount
+20417,2025-10-01 12:56:59,310,26,Corporate card,3944708,Approved,0,Pune,Small business,Advertising,Pixel Arc,2025-10,1,3944708,1759323419,343703,3944708,15,856834,,0,1,0,1,Unusual amount
+20411,2025-10-01 12:22:18,168,4,Bank transfer,2783339,Approved,0,Chennai,Mid-market,Software,ModuLab,2025-10,1,2783339,1759321338,608906,2783339,15,654554,,0,1,0,1,Unusual amount
+20228,2025-09-29 12:07:28,13,31,UPI,124093,Approved,0,Chennai,Mid-market,Meals,Lunchline,2025-09,1,124093,1759147648,1620661,124093,2,133019,146,1,0,0,1,Possible duplicate
+20164,2025-09-27 12:44:04,265,19,Bank transfer,327553,Approved,0,Kolkata,Enterprise,Office,Deskberry,2025-09,1,327553,1758977044,186817,327553,7,306635,142,1,0,0,1,Possible duplicate
+19982,2025-09-25 10:26:08,330,14,Bank transfer,3826220,Approved,0,Ahmedabad,Small business,Logistics,ParcelMint,2025-09,1,3826220,1758795968,1203930,3826220,13,234617,,0,1,0,1,Unusual amount
+19944,2025-09-24 16:08:31,567,2,Corporate card,9655540,Approved,0,Hyderabad,Mid-market,Software,KodeDesk,2025-09,1,9655540,1758730111,772452,9655540,15,867496,,0,1,0,1,Unusual amount
+19885,2025-09-24 09:13:20,503,9,Virtual card,3439097,Approved,0,Pune,Enterprise,Travel,CloudRail,2025-09,1,3439097,1758705200,753115,3439097,5,2559637,97,1,0,0,1,Possible duplicate
+19785,2025-09-23 11:57:48,163,25,Bank transfer,2604295,Approved,0,Delhi,Small business,Advertising,Reachline,2025-09,1,2604295,1758628668,1024010,2604295,8,558939,,0,1,0,1,Unusual amount
+19776,2025-09-23 10:59:49,571,8,UPI,401669,Approved,0,Delhi,Small business,Travel,Route Nine,2025-09,1,401669,1758625189,946965,401669,15,696100,101,1,0,0,1,Possible duplicate
+19644,2025-09-21 11:06:39,581,34,Corporate card,93642,Approved,0,Bengaluru,Small business,Meals,Mealport,2025-09,1,93642,1758452799,513375,93642,8,81967,72,1,0,0,1,Possible duplicate
+19553,2025-09-19 13:38:01,393,25,Corporate card,5410488,Approved,0,Chennai,Mid-market,Advertising,Reachline,2025-09,1,5410488,1758289081,346492,5410488,6,1114489,,0,1,0,1,Unusual amount
+19442,2025-09-18 13:02:31,578,8,Bank transfer,721097,Approved,0,Mumbai,Mid-market,Travel,Route Nine,2025-09,1,721097,1758200551,242660,721097,15,801470,39,1,0,0,1,Possible duplicate
+19404,2025-09-17 18:46:53,149,25,Corporate card,3675466,Approved,0,Pune,Small business,Advertising,Reachline,2025-09,1,3675466,1758134813,1915368,3675466,6,497830,,0,1,0,1,Unusual amount
+19349,2025-09-17 13:25:36,426,3,Bank transfer,6774950,Approved,0,Ahmedabad,Mid-market,Software,Cirrusly,2025-09,1,6774950,1758115536,1218474,6774950,5,546015,,0,1,0,1,Unusual amount
+19335,2025-09-17 10:01:46,156,10,UPI,663335,Approved,0,Chennai,Mid-market,Travel,Tripvista,2025-09,1,663335,1758103306,330,663335,14,1086136,,0,0,1,1,Rapid attempts
+19264,2025-09-16 13:20:29,101,4,Virtual card,1380626,Approved,0,Kolkata,Enterprise,Software,ModuLab,2025-09,1,1380626,1758028829,1115041,1380626,9,849259,109,1,0,0,1,Possible duplicate
+18978,2025-09-11 16:40:49,411,33,Corporate card,62364,Approved,0,Kolkata,Mid-market,Meals,Spice Room,2025-09,1,62364,1757608849,526963,62364,2,81977,198,1,0,0,1,Possible duplicate
+18868,2025-09-10 16:01:39,156,12,Virtual card,538722,Approved,0,Chennai,Mid-market,Travel,Flybloom,2025-09,1,538722,1757520099,354667,538722,13,1128244,139,1,0,0,1,Possible duplicate
+18546,2025-09-05 19:22:00,109,15,Virtual card,3621800,Approved,0,Chennai,Small business,Logistics,Haulbase,2025-09,1,3621800,1757100120,1474527,3621800,11,209255,,0,1,0,1,Unusual amount
+18278,2025-09-02 17:12:28,337,28,Corporate card,713406,Approved,0,Mumbai,Small business,Advertising,Adstreamz,2025-09,1,713406,1756833148,522189,713406,2,748479,255,1,0,0,1,Possible duplicate
+18241,2025-09-02 13:39:24,121,3,Virtual card,10056200,Approved,0,Bengaluru,Mid-market,Software,Cirrusly,2025-09,1,10056200,1756820364,493988,10056200,15,1251870,,0,1,0,1,Unusual amount
+18182,2025-09-01 16:56:39,170,8,Virtual card,857739,Approved,0,Pune,Enterprise,Travel,Route Nine,2025-09,1,857739,1756745799,330,857739,15,1661683,,0,0,1,1,Rapid attempts
+18134,2025-09-01 11:58:32,217,37,Bank transfer,284741,Approved,0,Pune,Small business,Utilities,Gridway,2025-09,1,284741,1756727912,330,284741,12,283861,,0,0,1,1,Rapid attempts
+18126,2025-09-01 11:11:41,390,1,UPI,535929,Approved,0,Bengaluru,Mid-market,Software,Stacklane,2025-09,1,535929,1756725101,500265,535929,6,815270,222,1,0,0,1,Possible duplicate
+17698,2025-08-26 09:41:49,514,13,Corporate card,531665,Approved,0,Pune,Small business,Logistics,Swiftloom,2025-08,1,531665,1756201309,330,531665,15,209758,,0,0,1,1,Rapid attempts
+17492,2025-08-21 16:33:01,402,4,UPI,837501,Approved,0,Pune,Enterprise,Software,ModuLab,2025-08,1,837501,1755793981,861311,837501,8,672543,145,1,0,0,1,Possible duplicate
+17428,2025-08-20 18:29:29,265,11,Corporate card,5898796,Approved,0,Kolkata,Enterprise,Travel,Aero Cove,2025-08,1,5898796,1755714569,272813,5898796,8,1184194,,0,1,0,1,Unusual amount
+17365,2025-08-20 10:26:38,506,8,Corporate card,15850860,Approved,0,Kolkata,Mid-market,Travel,Route Nine,2025-08,1,15850860,1755685598,762230,15850860,9,669342,,0,1,0,1,Unusual amount
+17136,2025-08-16 14:19:07,226,34,Corporate card,223079,Approved,0,Kolkata,Enterprise,Meals,Mealport,2025-08,1,223079,1755353947,957421,223079,13,262953,75,1,0,0,1,Possible duplicate
+17068,2025-08-15 13:27:31,387,2,Bank transfer,295992,Approved,0,Kolkata,Mid-market,Software,KodeDesk,2025-08,1,295992,1755264451,330,295992,10,740572,,0,0,1,1,Rapid attempts
+16875,2025-08-13 13:11:39,153,37,Corporate card,1006995,Approved,0,Chennai,Small business,Utilities,Gridway,2025-08,1,1006995,1755090699,330,1006995,2,653240,,0,0,1,1,Rapid attempts
+16599,2025-08-08 16:56:36,452,39,Corporate card,374794,Approved,0,Bengaluru,Enterprise,Utilities,Netlane,2025-08,1,374794,1754672196,609279,374794,5,1435767,74,1,0,0,1,Possible duplicate
+16572,2025-08-08 15:00:58,394,15,Bank transfer,255146,Approved,0,Bengaluru,Mid-market,Logistics,Haulbase,2025-08,1,255146,1754665258,971715,255146,15,329264,230,1,0,0,1,Possible duplicate
+16506,2025-08-07 18:27:23,449,45,Bank transfer,1807278,Approved,0,Ahmedabad,Small business,Equipment,Optic Desk,2025-08,1,1807278,1754591243,3045763,1807278,2,1689335,168,1,0,0,1,Possible duplicate
+16372,2025-08-06 15:07:24,224,31,Corporate card,143708,Approved,0,Pune,Enterprise,Meals,Lunchline,2025-08,1,143708,1754492844,439973,143708,8,225914,121,1,0,0,1,Possible duplicate
+16240,2025-08-04 18:44:08,529,7,Corporate card,727939,Approved,0,Chennai,Mid-market,Travel,Jetway Go,2025-08,1,727939,1754333048,637816,727939,3,829374,25,1,0,0,1,Possible duplicate
+16146,2025-08-03 16:54:59,176,3,Corporate card,134051,Approved,0,Ahmedabad,Small business,Software,Cirrusly,2025-08,1,134051,1754240099,521995,134051,10,316935,257,1,0,0,1,Possible duplicate
+16122,2025-08-02 16:58:06,50,31,Virtual card,52146,Approved,0,Ahmedabad,Small business,Meals,Lunchline,2025-08,1,52146,1754153886,1567749,52146,3,96188,250,1,0,0,1,Possible duplicate
+16080,2025-08-01 16:37:59,310,8,Corporate card,314929,Approved,0,Pune,Small business,Travel,Route Nine,2025-08,1,314929,1754066279,272408,314929,15,826643,215,1,0,0,1,Possible duplicate
+15918,2025-07-31 08:48:20,549,26,Bank transfer,4744344,Approved,0,Kolkata,Mid-market,Advertising,Pixel Arc,2025-07,1,4744344,1753951700,472030,4744344,5,850494,,0,1,0,1,Unusual amount
+15895,2025-07-30 16:54:37,567,36,UPI,174344,Approved,0,Hyderabad,Mid-market,Meals,Bowl Alley,2025-07,1,174344,1753894477,789410,174344,11,144295,82,1,0,0,1,Possible duplicate
+15692,2025-07-28 15:57:27,594,7,Corporate card,1451413,Approved,0,Delhi,Mid-market,Travel,Jetway Go,2025-07,1,1451413,1753718247,110924,1451413,15,1108150,180,1,0,0,1,Possible duplicate
+15625,2025-07-28 10:19:56,253,9,UPI,3202446,Approved,0,Bengaluru,Small business,Travel,CloudRail,2025-07,1,3202446,1753697996,3610056,3202446,5,622976,,0,1,0,1,Unusual amount
+15616,2025-07-27 17:10:04,453,43,UPI,10108520,Approved,0,Bengaluru,Mid-market,Equipment,Kit Depot,2025-07,1,10108520,1753636204,945247,10108520,5,1375379,,0,1,0,1,Unusual amount
+15548,2025-07-25 18:06:43,377,5,Virtual card,8991070,Approved,0,Hyderabad,Enterprise,Software,Flux Suite,2025-07,1,8991070,1753466803,1214600,8991070,15,741227,,0,1,0,1,Unusual amount
+15406,2025-07-24 12:28:23,397,25,UPI,21836980,Approved,0,Pune,Mid-market,Advertising,Reachline,2025-07,1,21836980,1753360103,231192,21836980,8,1716482,,0,1,0,1,Unusual amount
+15377,2025-07-23 20:37:29,66,38,Corporate card,616039,Approved,0,Bengaluru,Small business,Utilities,Wattline,2025-07,1,616039,1753303049,122510,616039,3,456041,150,1,0,0,1,Possible duplicate
+15356,2025-07-23 15:50:20,157,37,Corporate card,201713,Approved,0,Delhi,Small business,Utilities,Gridway,2025-07,1,201713,1753285820,169379,201713,12,359078,57,1,0,0,1,Possible duplicate
+15280,2025-07-22 18:29:25,394,30,Corporate card,4512009,Approved,0,Bengaluru,Mid-market,Advertising,Sprout Media,2025-07,1,4512009,1753208965,535185,4512009,6,1021521,,0,1,0,1,Unusual amount
+15186,2025-07-21 19:08:19,197,12,Corporate card,271692,Approved,0,Hyderabad,Mid-market,Travel,Flybloom,2025-07,1,271692,1753124899,1072655,271692,5,1411588,140,1,0,0,1,Possible duplicate
+15118,2025-07-21 11:30:34,156,3,UPI,700996,Approved,0,Chennai,Mid-market,Software,Cirrusly,2025-07,1,700996,1753097434,748856,700996,11,697999,249,1,0,0,1,Possible duplicate
+15038,2025-07-18 17:58:54,333,19,Corporate card,3125336,Approved,0,Ahmedabad,Mid-market,Office,Deskberry,2025-07,1,3125336,1752861534,1470466,3125336,6,252397,,0,1,0,1,Unusual amount
+14926,2025-07-17 15:35:12,52,33,Corporate card,43281,Approved,0,Chennai,Small business,Meals,Spice Room,2025-07,1,43281,1752766512,190104,43281,4,78581,264,1,0,0,1,Possible duplicate
+14911,2025-07-17 14:34:24,404,6,Bank transfer,287065,Approved,287065,Delhi,Small business,Software,Nestware,2025-07,1,287065,1752762864,330,0,12,387161,,0,0,1,1,Rapid attempts
+14787,2025-07-16 08:39:22,168,28,Corporate card,5112750,Approved,0,Chennai,Mid-market,Advertising,Adstreamz,2025-07,1,5112750,1752655162,411865,5112750,11,1162158,,0,1,0,1,Unusual amount
+14719,2025-07-15 12:39:27,265,10,UPI,1662935,Approved,0,Kolkata,Enterprise,Travel,Tripvista,2025-07,1,1662935,1752583167,420844,1662935,4,1211387,185,1,0,0,1,Possible duplicate
+14456,2025-07-10 14:59:46,463,22,UPI,405103,Approved,0,Mumbai,Enterprise,Office,Workbay,2025-07,1,405103,1752159586,330,405103,1,409898,,0,0,1,1,Rapid attempts
+14321,2025-07-09 10:07:37,564,23,Virtual card,4636080,Approved,0,Hyderabad,Mid-market,Office,Pencil Loft,2025-07,1,4636080,1752055657,1792928,4636080,11,356930,,0,1,0,1,Unusual amount
+14268,2025-07-08 13:49:58,490,40,UPI,139144,Approved,0,Bengaluru,Small business,Utilities,Flow Works,2025-07,1,139144,1751982598,92972,139144,10,473435,94,1,0,0,1,Possible duplicate
+14203,2025-07-07 16:09:37,452,13,Corporate card,362041,Approved,0,Bengaluru,Enterprise,Logistics,Swiftloom,2025-07,1,362041,1751904577,330,362041,8,956690,,0,0,1,1,Rapid attempts
+14192,2025-07-07 15:18:09,465,26,UPI,28249480,Approved,0,Hyderabad,Mid-market,Advertising,Pixel Arc,2025-07,1,28249480,1751901489,504211,28249480,5,1575266,,0,1,0,1,Unusual amount
+14110,2025-07-05 13:41:11,20,34,Corporate card,119457,Approved,0,Chennai,Mid-market,Meals,Mealport,2025-07,1,119457,1751722871,423995,119457,15,132976,105,1,0,0,1,Possible duplicate
+14033,2025-07-04 12:58:38,595,27,UPI,690508,Approved,0,Chennai,Small business,Advertising,Signal Grove,2025-07,1,690508,1751633918,3449692,690508,3,649086,251,1,0,0,1,Possible duplicate
+13734,2025-06-30 15:34:12,269,11,Corporate card,1135112,Approved,0,Kolkata,Small business,Travel,Aero Cove,2025-06,1,1135112,1751297652,601915,1135112,7,979681,150,1,0,0,1,Possible duplicate
+13724,2025-06-30 14:41:20,80,43,Bank transfer,8564721,Approved,0,Kolkata,Mid-market,Equipment,Kit Depot,2025-06,1,8564721,1751294480,436632,8564721,6,1846191,,0,1,0,1,Unusual amount
+13716,2025-06-30 14:03:22,141,42,Corporate card,396592,Approved,0,Hyderabad,Small business,Utilities,Urban Watts,2025-06,1,396592,1751292202,330,396592,0,,,0,0,1,1,Rapid attempts
+13661,2025-06-28 18:19:03,407,1,Corporate card,370208,Approved,0,Mumbai,Small business,Software,Stacklane,2025-06,1,370208,1751134743,4062758,370208,4,292087,141,1,0,0,1,Possible duplicate
+13423,2025-06-25 14:47:33,405,24,Virtual card,2951110,Approved,0,Bengaluru,Enterprise,Office,Cabinet Co,2025-06,1,2951110,1750862853,508648,2951110,6,566614,,0,1,0,1,Unusual amount
+13382,2025-06-25 10:02:42,17,7,UPI,744107,Approved,0,Hyderabad,Small business,Travel,Jetway Go,2025-06,1,744107,1750845762,671515,744107,15,836064,71,1,0,0,1,Possible duplicate
+13140,2025-06-20 14:32:22,142,31,Bank transfer,38829,Approved,0,Mumbai,Small business,Meals,Lunchline,2025-06,1,38829,1750429942,446918,38829,6,60492,20,1,0,0,1,Possible duplicate
+13125,2025-06-20 13:23:16,229,15,Bank transfer,497040,Approved,0,Delhi,Mid-market,Logistics,Haulbase,2025-06,1,497040,1750425796,94321,497040,4,402577,241,1,0,0,1,Possible duplicate
+12971,2025-06-18 15:13:11,506,9,UPI,331625,Approved,0,Kolkata,Mid-market,Travel,CloudRail,2025-06,1,331625,1750259591,330,331625,7,738408,,0,0,1,1,Rapid attempts
+12809,2025-06-16 16:34:26,6,6,Corporate card,706716,Approved,0,Ahmedabad,Enterprise,Software,Nestware,2025-06,1,706716,1750091666,351524,706716,15,872194,100,1,0,0,1,Possible duplicate
+12532,2025-06-12 08:41:28,1,2,UPI,931875,Approved,0,Ahmedabad,Mid-market,Software,KodeDesk,2025-06,1,931875,1749717688,150160,931875,14,427516,222,1,0,0,1,Possible duplicate
+12335,2025-06-09 15:23:51,109,13,UPI,180408,Approved,0,Chennai,Small business,Logistics,Swiftloom,2025-06,1,180408,1749482631,461181,180408,7,209144,60,1,0,0,1,Possible duplicate
+12313,2025-06-09 13:59:04,554,9,UPI,11487250,Approved,0,Chennai,Enterprise,Travel,CloudRail,2025-06,1,11487250,1749477544,456736,11487250,6,1611056,,0,1,0,1,Unusual amount
+12274,2025-06-08 23:41:11,178,6,Corporate card,5224255,Approved,0,Kolkata,Enterprise,Software,Nestware,2025-06,1,5224255,1749426071,388542,5224255,15,1271891,,0,1,0,1,Unusual amount
+12086,2025-06-05 15:42:50,224,15,Bank transfer,3878390,Approved,0,Pune,Enterprise,Logistics,Haulbase,2025-06,1,3878390,1749138170,21238,3878390,6,823575,,0,1,0,1,Unusual amount
+12062,2025-06-05 13:41:09,117,1,Corporate card,8755300,Approved,0,Pune,Mid-market,Software,Stacklane,2025-06,1,8755300,1749130869,1477628,8755300,6,587035,,0,1,0,1,Unusual amount
+12045,2025-06-05 11:29:58,405,45,Bank transfer,2707277,Approved,0,Bengaluru,Enterprise,Equipment,Optic Desk,2025-06,1,2707277,1749122998,511661,2707277,6,12101158,149,1,0,0,1,Possible duplicate
+11944,2025-06-03 16:10:18,260,31,Virtual card,97805,Approved,0,Hyderabad,Mid-market,Meals,Lunchline,2025-06,1,97805,1748967018,2926167,97805,2,82060,133,1,0,0,1,Possible duplicate
+11413,2025-05-26 17:56:05,380,23,UPI,106530,Approved,0,Hyderabad,Mid-market,Office,Pencil Loft,2025-05,1,106530,1748282165,553282,106530,2,372042,95,1,0,0,1,Possible duplicate
+11382,2025-05-26 14:41:12,259,7,Corporate card,4088898,Approved,0,Delhi,Small business,Travel,Jetway Go,2025-05,1,4088898,1748270472,947332,4088898,6,631752,,0,1,0,1,Unusual amount
+11360,2025-05-26 12:25:16,513,19,Corporate card,397655,Approved,0,Ahmedabad,Small business,Office,Deskberry,2025-05,1,397655,1748262316,2404870,397655,2,382301,61,1,0,0,1,Possible duplicate
+11250,2025-05-23 15:24:26,501,2,UPI,4041906,Approved,0,Delhi,Mid-market,Software,KodeDesk,2025-05,1,4041906,1748013866,592511,4041906,10,750994,,0,1,0,1,Unusual amount
+11123,2025-05-22 10:36:20,175,21,UPI,336539,Approved,0,Ahmedabad,Small business,Office,Paper Tide,2025-05,1,336539,1747910180,586995,336539,2,307942,17,1,0,0,1,Possible duplicate
+11052,2025-05-21 11:34:44,142,19,Corporate card,2840830,Approved,0,Mumbai,Small business,Office,Deskberry,2025-05,1,2840830,1747827284,1210382,2840830,9,197467,,0,1,0,1,Unusual amount
+10988,2025-05-20 14:56:14,540,2,Corporate card,7327920,Approved,0,Mumbai,Mid-market,Software,KodeDesk,2025-05,1,7327920,1747752974,90723,7327920,15,836336,,0,1,0,1,Unusual amount
+10797,2025-05-16 17:21:37,75,16,Corporate card,174264,Approved,0,Kolkata,Small business,Logistics,Docktrail,2025-05,1,174264,1747416097,1229592,174264,8,202441,226,1,0,0,1,Possible duplicate
+10735,2025-05-16 09:54:58,89,5,Corporate card,374616,Approved,0,Bengaluru,Small business,Software,Flux Suite,2025-05,1,374616,1747389298,933830,374616,10,474232,178,1,0,0,1,Possible duplicate
+10639,2025-05-14 20:25:26,122,29,Corporate card,966610,Approved,966610,Delhi,Mid-market,Advertising,Brandfield,2025-05,1,966610,1747254326,1078436,0,3,986390,18,1,0,0,1,Possible duplicate
+10381,2025-05-11 16:16:52,594,2,UPI,510586,Approved,0,Delhi,Mid-market,Software,KodeDesk,2025-05,1,510586,1746980212,330,510586,15,496118,,0,0,1,1,Rapid attempts
+10149,2025-05-07 15:34:31,310,7,Bank transfer,1220540,Approved,0,Pune,Small business,Travel,Jetway Go,2025-05,1,1220540,1746632071,75457,1220540,15,748762,84,1,0,0,1,Possible duplicate
+10129,2025-05-07 13:40:29,550,44,UPI,872057,Approved,0,Pune,Small business,Equipment,Circuit Bay,2025-05,1,872057,1746625229,592605,872057,1,872057,38,1,0,0,1,Possible duplicate
+10097,2025-05-07 10:00:50,49,38,Corporate card,5072550,Approved,0,Delhi,Mid-market,Utilities,Wattline,2025-05,1,5072550,1746612050,403275,5072550,5,416178,,0,1,0,1,Unusual amount
+10002,2025-05-05 18:42:39,310,14,Bank transfer,335229,Approved,0,Pune,Small business,Logistics,ParcelMint,2025-05,1,335229,1746470559,330,335229,14,703530,,0,0,1,1,Rapid attempts
+9912,2025-05-04 15:29:38,549,2,Bank transfer,5988355,Approved,0,Kolkata,Mid-market,Software,KodeDesk,2025-05,1,5988355,1746372578,360141,5988355,10,787821,,0,1,0,1,Unusual amount
+9855,2025-05-02 16:25:15,594,25,Bank transfer,8712970,Approved,0,Delhi,Mid-market,Advertising,Reachline,2025-05,1,8712970,1746203115,8384,8712970,14,1245651,,0,1,0,1,Unusual amount
+9842,2025-05-02 15:14:05,422,17,Virtual card,160024,Approved,0,Bengaluru,Small business,Logistics,Rapid Box,2025-05,1,160024,1746198845,456901,160024,9,184779,167,1,0,0,1,Possible duplicate
+9826,2025-05-02 13:06:32,49,32,UPI,131173,Approved,0,Delhi,Mid-market,Meals,Bean Yard,2025-05,1,131173,1746191192,327012,131173,12,84332,81,1,0,0,1,Possible duplicate
+9653,2025-04-30 11:12:15,101,38,Corporate card,1677630,Approved,0,Kolkata,Enterprise,Utilities,Wattline,2025-04,1,1677630,1746011535,86608,1677630,1,1677630,99,1,0,0,1,Possible duplicate
+9603,2025-04-29 15:06:28,347,28,Corporate card,20895670,Approved,0,Pune,Enterprise,Advertising,Adstreamz,2025-04,1,20895670,1745939188,432345,20895670,6,2339779,,0,1,0,1,Unusual amount
+9344,2025-04-25 13:03:28,137,9,Corporate card,6670909,Approved,0,Pune,Enterprise,Travel,CloudRail,2025-04,1,6670909,1745586208,1199883,6670909,6,1251748,,0,1,0,1,Unusual amount
+9297,2025-04-24 18:51:46,188,43,Corporate card,900770,Approved,0,Delhi,Small business,Equipment,Kit Depot,2025-04,1,900770,1745520706,524443,900770,1,900770,64,1,0,0,1,Possible duplicate
+9083,2025-04-22 13:55:49,540,10,UPI,5526663,Approved,0,Mumbai,Mid-market,Travel,Tripvista,2025-04,1,5526663,1745330149,434755,5526663,15,1281802,,0,1,0,1,Unusual amount
+9039,2025-04-21 19:29:16,80,37,Corporate card,5316930,Approved,0,Kolkata,Mid-market,Utilities,Gridway,2025-04,1,5316930,1745263756,364310,5316930,8,652269,,0,1,0,1,Unusual amount
+8940,2025-04-19 15:59:05,599,1,Corporate card,794471,Approved,0,Chennai,Enterprise,Software,Stacklane,2025-04,1,794471,1745078345,2512086,794471,4,854199,94,1,0,0,1,Possible duplicate
+8815,2025-04-17 16:45:57,197,6,Bank transfer,1094149,Approved,0,Hyderabad,Mid-market,Software,Nestware,2025-04,1,1094149,1744908357,507526,1094149,2,704539,87,1,0,0,1,Possible duplicate
+8758,2025-04-17 11:01:57,75,26,Corporate card,3277630,Approved,0,Kolkata,Small business,Advertising,Pixel Arc,2025-04,1,3277630,1744887717,186817,3277630,5,739396,,0,1,0,1,Unusual amount
+8634,2025-04-15 15:45:52,394,14,Corporate card,219528,Approved,0,Bengaluru,Mid-market,Logistics,ParcelMint,2025-04,1,219528,1744731952,168864,219528,7,226414,217,1,0,0,1,Possible duplicate
+8625,2025-04-15 14:24:01,539,19,Corporate card,114259,Approved,0,Bengaluru,Small business,Office,Deskberry,2025-04,1,114259,1744727041,330,114259,1,27073,,0,0,1,1,Rapid attempts
+8602,2025-04-15 12:07:50,490,9,Corporate card,4230935,Approved,0,Bengaluru,Small business,Travel,CloudRail,2025-04,1,4230935,1744718870,429125,4230935,12,867445,,0,1,0,1,Unusual amount
+8550,2025-04-14 15:34:53,367,12,Corporate card,1147310,Approved,0,Ahmedabad,Mid-market,Travel,Flybloom,2025-04,1,1147310,1744644893,344422,1147310,8,1859502,93,1,0,0,1,Possible duplicate
+8451,2025-04-12 11:02:29,204,31,Bank transfer,283095,Approved,0,Delhi,Small business,Meals,Lunchline,2025-04,1,283095,1744455749,330,283095,8,64377,,0,0,1,1,Rapid attempts
+8427,2025-04-11 17:57:06,417,36,Virtual card,27778,Approved,0,Kolkata,Small business,Meals,Bowl Alley,2025-04,1,27778,1744394226,330,27778,5,56033,,0,0,1,1,Rapid attempts
+8248,2025-04-09 19:07:35,17,38,UPI,280164,Approved,0,Hyderabad,Small business,Utilities,Wattline,2025-04,1,280164,1744225655,523730,280164,6,441851,90,1,0,0,1,Possible duplicate
+8017,2025-04-07 13:10:29,574,22,Corporate card,404340,Approved,0,Chennai,Mid-market,Office,Workbay,2025-04,1,404340,1744031429,345053,404340,4,412389,182,1,0,0,1,Possible duplicate
+7975,2025-04-06 12:52:13,309,20,UPI,375011,Approved,375011,Kolkata,Small business,Office,Office Cove,2025-04,1,375011,1743943933,2299438,0,2,253114,221,1,0,0,1,Possible duplicate
+7952,2025-04-05 11:57:33,204,4,Corporate card,191757,Approved,0,Delhi,Small business,Software,ModuLab,2025-04,1,191757,1743854253,761969,191757,15,424680,164,1,0,0,1,Possible duplicate
+7871,2025-04-04 10:24:14,146,14,Bank transfer,109732,Approved,0,Ahmedabad,Small business,Logistics,ParcelMint,2025-04,1,109732,1743762254,1699013,109732,7,186100,261,1,0,0,1,Possible duplicate
+7481,2025-03-29 12:51:36,476,32,Bank transfer,97559,Approved,0,Ahmedabad,Small business,Meals,Bean Yard,2025-03,1,97559,1743252696,330,97559,6,159908,,0,0,1,1,Rapid attempts
+7458,2025-03-28 17:44:02,578,8,Corporate card,1479108,Approved,0,Mumbai,Mid-market,Travel,Route Nine,2025-03,1,1479108,1743183842,948397,1479108,6,1526975,20,1,0,0,1,Possible duplicate
+7384,2025-03-28 06:17:20,574,9,Corporate card,2756725,Approved,0,Chennai,Mid-market,Travel,CloudRail,2025-03,1,2756725,1743142640,1765043,2756725,3,1789297,248,1,0,0,1,Possible duplicate
+7316,2025-03-27 10:41:53,409,1,Corporate card,202183,Approved,0,Mumbai,Small business,Software,Stacklane,2025-03,1,202183,1743072113,330,202183,2,620060,,0,0,1,1,Rapid attempts
+7310,2025-03-27 10:00:31,121,13,Bank transfer,2746934,Approved,0,Bengaluru,Mid-market,Logistics,Swiftloom,2025-03,1,2746934,1743069631,149422,2746934,9,446263,,0,1,0,1,Unusual amount
+7283,2025-03-26 17:06:12,238,7,Virtual card,1498430,Approved,0,Pune,Mid-market,Travel,Jetway Go,2025-03,1,1498430,1743008772,85690,1498430,15,846265,196,1,0,0,1,Possible duplicate
+7254,2025-03-26 13:40:21,310,13,Corporate card,6214910,Approved,0,Pune,Small business,Logistics,Swiftloom,2025-03,1,6214910,1742996421,163204,6214910,11,282550,,0,1,0,1,Unusual amount
+7240,2025-03-26 12:43:04,392,19,UPI,123768,Approved,0,Delhi,Small business,Office,Deskberry,2025-03,1,123768,1742992984,525600,123768,6,188976,80,1,0,0,1,Possible duplicate
+6611,2025-03-18 13:02:31,382,45,UPI,3144160,Approved,0,Mumbai,Enterprise,Equipment,Optic Desk,2025-03,1,3144160,1742302951,847472,3144160,2,2578907,113,1,0,0,1,Possible duplicate
+6556,2025-03-17 17:23:40,594,18,Corporate card,2507470,Approved,0,Delhi,Mid-market,Logistics,Milepost,2025-03,1,2507470,1742232220,175811,2507470,15,506531,,0,1,0,1,Unusual amount
+6340,2025-03-14 12:41:33,405,13,Virtual card,389407,Approved,0,Bengaluru,Enterprise,Logistics,Swiftloom,2025-03,1,389407,1741956093,165983,389407,6,415510,127,1,0,0,1,Possible duplicate
+6207,2025-03-12 18:47:50,308,1,UPI,487358,Approved,0,Chennai,Mid-market,Software,Stacklane,2025-03,1,487358,1741805270,330,487358,3,550549,,0,0,1,1,Rapid attempts
+6027,2025-03-11 08:50:56,283,3,Bank transfer,295763,Approved,0,Delhi,Small business,Software,Cirrusly,2025-03,1,295763,1741683056,589252,295763,5,332382,205,1,0,0,1,Possible duplicate
+5930,2025-03-09 14:44:22,295,7,Corporate card,1206400,Approved,0,Chennai,Mid-market,Travel,Jetway Go,2025-03,1,1206400,1741531462,845912,1206400,7,1049734,207,1,0,0,1,Possible duplicate
+5762,2025-03-06 13:47:52,438,18,UPI,146952,Approved,0,Hyderabad,Small business,Logistics,Milepost,2025-03,1,146952,1741268872,587066,146952,1,146952,223,1,0,0,1,Possible duplicate
+5661,2025-03-05 13:10:30,394,2,Corporate card,259726,Approved,0,Bengaluru,Mid-market,Software,KodeDesk,2025-03,1,259726,1741180230,426962,259726,6,651382,205,1,0,0,1,Possible duplicate
+5564,2025-03-04 13:36:19,82,1,Corporate card,166139,Approved,0,Pune,Small business,Software,Stacklane,2025-03,1,166139,1741095379,687448,166139,3,452993,232,1,0,0,1,Possible duplicate
+5421,2025-03-02 08:39:33,540,38,Bank transfer,6851100,Approved,0,Mumbai,Mid-market,Utilities,Wattline,2025-03,1,6851100,1740904773,225644,6851100,6,784004,,0,1,0,1,Unusual amount
+5362,2025-02-28 15:12:01,514,4,UPI,614210,Approved,0,Pune,Small business,Software,ModuLab,2025-02,1,614210,1740755521,607065,614210,11,466115,129,1,0,0,1,Possible duplicate
+5271,2025-02-27 14:21:18,465,38,Corporate card,343659,Approved,0,Hyderabad,Mid-market,Utilities,Wattline,2025-02,1,343659,1740666078,330,343659,1,197759,,0,0,1,1,Rapid attempts
+5198,2025-02-26 15:12:17,329,3,Corporate card,419769,Approved,0,Bengaluru,Mid-market,Software,Cirrusly,2025-02,1,419769,1740582737,1037652,419769,8,740602,117,1,0,0,1,Possible duplicate
+4944,2025-02-21 19:00:41,473,14,Corporate card,306780,Approved,0,Delhi,Small business,Logistics,ParcelMint,2025-02,1,306780,1740164441,6932254,306780,2,266219,18,1,0,0,1,Possible duplicate
+4436,2025-02-14 13:16:46,72,31,UPI,122775,Approved,0,Bengaluru,Small business,Meals,Lunchline,2025-02,1,122775,1739539006,776913,122775,7,107997,179,1,0,0,1,Possible duplicate
+4387,2025-02-13 17:56:12,285,2,Bank transfer,3673412,Approved,0,Chennai,Mid-market,Software,KodeDesk,2025-02,1,3673412,1739469372,1323631,3673412,5,586156,,0,1,0,1,Unusual amount
+4192,2025-02-11 13:51:49,397,14,Corporate card,202310,Approved,0,Pune,Mid-market,Logistics,ParcelMint,2025-02,1,202310,1739281909,330,202310,2,625709,,0,0,1,1,Rapid attempts
+3859,2025-02-06 11:37:25,89,1,UPI,171068,Approved,0,Bengaluru,Small business,Software,Stacklane,2025-02,1,171068,1738841845,867684,171068,4,395727,208,1,0,0,1,Possible duplicate
+3836,2025-02-05 18:38:27,146,37,Bank transfer,277319,Approved,0,Ahmedabad,Small business,Utilities,Gridway,2025-02,1,277319,1738780707,196449,277319,1,277319,230,1,0,0,1,Possible duplicate
+3800,2025-02-05 13:27:59,20,31,Bank transfer,107075,Approved,0,Chennai,Mid-market,Meals,Lunchline,2025-02,1,107075,1738762079,317625,107075,6,84931,245,1,0,0,1,Possible duplicate
+3673,2025-02-03 15:36:00,410,19,Corporate card,659399,Approved,0,Mumbai,Enterprise,Office,Deskberry,2025-02,1,659399,1738596960,942319,659399,3,492981,39,1,0,0,1,Possible duplicate
+3637,2025-02-03 12:08:27,146,27,Corporate card,558701,Approved,0,Ahmedabad,Small business,Advertising,Signal Grove,2025-02,1,558701,1738584507,767055,558701,2,541772,249,1,0,0,1,Possible duplicate
+3519,2025-01-31 14:04:42,170,10,Bank transfer,1130116,Approved,0,Pune,Enterprise,Travel,Tripvista,2025-01,1,1130116,1738332282,492516,1130116,3,1173075,170,1,0,0,1,Possible duplicate
+3490,2025-01-31 04:55:34,338,32,Corporate card,155223,Approved,0,Bengaluru,Mid-market,Meals,Bean Yard,2025-01,1,155223,1738299334,819178,155223,2,113453,227,1,0,0,1,Possible duplicate
+3435,2025-01-30 12:13:40,145,25,Corporate card,479694,Approved,0,Mumbai,Small business,Advertising,Reachline,2025-01,1,479694,1738239220,2159566,479694,2,520140,114,1,0,0,1,Possible duplicate
+3383,2025-01-29 14:52:23,540,32,UPI,492462,Approved,0,Mumbai,Mid-market,Meals,Bean Yard,2025-01,1,492462,1738162343,86450,492462,4,316844,29,1,0,0,1,Possible duplicate
+3304,2025-01-28 14:18:13,141,25,Corporate card,257319,Approved,0,Hyderabad,Small business,Advertising,Reachline,2025-01,1,257319,1738073893,330,257319,2,681473,,0,0,1,1,Rapid attempts
+2954,2025-01-22 10:00:17,17,33,Bank transfer,68909,Approved,0,Hyderabad,Small business,Meals,Spice Room,2025-01,1,68909,1737540017,1007313,68909,2,86806,102,1,0,0,1,Possible duplicate
+2861,2025-01-20 19:48:35,137,11,UPI,3393957,Approved,0,Pune,Enterprise,Travel,Aero Cove,2025-01,1,3393957,1737402515,1571258,3393957,5,823306,,0,1,0,1,Unusual amount
+2835,2025-01-20 15:28:01,528,22,Bank transfer,1872810,Approved,0,Hyderabad,Enterprise,Office,Workbay,2025-01,1,1872810,1737386881,3301538,1872810,1,1872810,56,1,0,0,1,Possible duplicate
+2648,2025-01-16 14:10:00,540,6,Corporate card,308856,Approved,0,Mumbai,Mid-market,Software,Nestware,2025-01,1,308856,1737036600,330,308856,10,735109,,0,0,1,1,Rapid attempts
+2647,2025-01-16 14:08:10,540,11,Bank transfer,3494392,Approved,0,Mumbai,Mid-market,Travel,Aero Cove,2025-01,1,3494392,1737036490,561,3494392,7,1105318,,0,0,1,1,Rapid attempts
+2554,2025-01-15 12:39:59,420,17,Bank transfer,171312,Approved,0,Ahmedabad,Enterprise,Logistics,Rapid Box,2025-01,1,171312,1736944799,1013673,171312,5,365166,85,1,0,0,1,Possible duplicate
+2081,2025-01-06 15:21:10,20,1,Virtual card,352136,Approved,0,Chennai,Mid-market,Software,Stacklane,2025-01,1,352136,1736176870,526222,352136,5,403776,189,1,0,0,1,Possible duplicate
+1918,2025-01-02 16:11:08,546,7,Corporate card,334118,Approved,0,Ahmedabad,Small business,Travel,Jetway Go,2025-01,1,334118,1735834268,272258,334118,5,428982,181,1,0,0,1,Possible duplicate
+1743,2024-12-31 13:06:55,72,18,Corporate card,290223,Approved,0,Bengaluru,Small business,Logistics,Milepost,2024-12,1,290223,1735650415,692674,290223,1,290223,261,1,0,0,1,Possible duplicate
+1730,2024-12-31 12:07:31,11,39,UPI,257814,Approved,0,Hyderabad,Small business,Utilities,Netlane,2024-12,1,257814,1735646851,686185,257814,2,200867,69,1,0,0,1,Possible duplicate
+1286,2024-12-23 15:19:00,23,7,UPI,750457,Approved,0,Ahmedabad,Enterprise,Travel,Jetway Go,2024-12,1,750457,1734967140,260147,750457,3,1143613,189,1,0,0,1,Possible duplicate
+1273,2024-12-23 14:13:39,109,25,Corporate card,1062316,Approved,0,Chennai,Small business,Advertising,Reachline,2024-12,1,1062316,1734963219,352644,1062316,1,1062316,59,1,0,0,1,Possible duplicate
+1248,2024-12-23 12:11:05,546,7,Corporate card,566699,Approved,0,Ahmedabad,Small business,Travel,Jetway Go,2024-12,1,566699,1734955865,330,566699,2,412068,,0,0,1,1,Rapid attempts
+1169,2024-12-20 17:57:26,199,13,UPI,229179,Approved,0,Bengaluru,Small business,Logistics,Swiftloom,2024-12,1,229179,1734717446,367776,229179,1,229179,182,1,0,0,1,Possible duplicate
+1075,2024-12-19 14:05:39,170,1,Corporate card,1687343,Approved,0,Pune,Enterprise,Software,Stacklane,2024-12,1,1687343,1734617139,510657,1687343,3,1064848,267,1,0,0,1,Possible duplicate
+951,2024-12-17 16:19:31,178,25,Corporate card,591229,Approved,0,Kolkata,Enterprise,Advertising,Reachline,2024-12,1,591229,1734452371,330,591229,0,,,0,0,1,1,Rapid attempts
+548,2024-12-10 16:08:54,434,28,UPI,1333991,Approved,0,Ahmedabad,Mid-market,Advertising,Adstreamz,2024-12,1,1333991,1733846934,,1333991,1,1333991,92,1,0,0,1,Possible duplicate
+357,2024-12-06 15:50:13,599,31,UPI,216521,Approved,0,Chennai,Enterprise,Meals,Lunchline,2024-12,1,216521,1733500213,,216521,1,216521,187,1,0,0,1,Possible duplicate
+194,2024-12-04 14:48:37,20,45,Corporate card,1130397,Approved,0,Chennai,Mid-market,Equipment,Optic Desk,2024-12,1,1130397,1733323717,99682,1130397,1,1130397,107,1,0,0,1,Possible duplicate

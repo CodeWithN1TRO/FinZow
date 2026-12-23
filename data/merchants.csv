@@ -1,0 +1,49 @@
+merchant_id,merchant,category
+1,Stacklane,Software
+2,KodeDesk,Software
+3,Cirrusly,Software
+4,ModuLab,Software
+5,Flux Suite,Software
+6,Nestware,Software
+7,Jetway Go,Travel
+8,Route Nine,Travel
+9,CloudRail,Travel
+10,Tripvista,Travel
+11,Aero Cove,Travel
+12,Flybloom,Travel
+13,Swiftloom,Logistics
+14,ParcelMint,Logistics
+15,Haulbase,Logistics
+16,Docktrail,Logistics
+17,Rapid Box,Logistics
+18,Milepost,Logistics
+19,Deskberry,Office
+20,Office Cove,Office
+21,Paper Tide,Office
+22,Workbay,Office
+23,Pencil Loft,Office
+24,Cabinet Co,Office
+25,Reachline,Advertising
+26,Pixel Arc,Advertising
+27,Signal Grove,Advertising
+28,Adstreamz,Advertising
+29,Brandfield,Advertising
+30,Sprout Media,Advertising
+31,Lunchline,Meals
+32,Bean Yard,Meals
+33,Spice Room,Meals
+34,Mealport,Meals
+35,Canteen Co,Meals
+36,Bowl Alley,Meals
+37,Gridway,Utilities
+38,Wattline,Utilities
+39,Netlane,Utilities
+40,Flow Works,Utilities
+41,IndiFiber,Utilities
+42,Urban Watts,Utilities
+43,Kit Depot,Equipment
+44,Circuit Bay,Equipment
+45,Optic Desk,Equipment
+46,CoreCart,Equipment
+47,Wire Labs,Equipment
+48,Gear House,Equipment

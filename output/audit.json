@@ -1,0 +1,11 @@
+{
+  "attempts": 60000,
+  "net_paise": 38821033729,
+  "flagged": 555,
+  "source": "Synthetic data",
+  "snapshot": "8cb0cf3124127335",
+  "first_month": "2024-12",
+  "last_month": "2026-11",
+  "brief": "2026-11",
+  "checks": "passed"
+}

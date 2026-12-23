@@ -1,0 +1,36 @@
+DEFINE
+    MEASURE 'Payments'[Transactions] = COUNTROWS(Payments)
+
+    MEASURE 'Payments'[Approvals] = SUM(Payments[approved])
+
+    MEASURE 'Payments'[Approval rate] = DIVIDE([Approvals], [Transactions])
+
+    MEASURE 'Payments'[Active customers] = CALCULATE(DISTINCTCOUNT(Payments[account_id]), KEEPFILTERS(Payments[approved] = 1))
+
+    MEASURE 'Payments'[Gross spend] = DIVIDE(SUM(Payments[gross_paise]), 100)
+
+    MEASURE 'Payments'[Refunds] = DIVIDE(SUM(Payments[refund_paise]), 100)
+
+    MEASURE 'Payments'[Refund rate] = DIVIDE([Refunds], [Gross spend])
+
+    MEASURE 'Payments'[Net spend] = [Gross spend] - [Refunds]
+
+    MEASURE 'Payments'[Average ticket] = DIVIDE([Net spend], [Approvals])
+
+    MEASURE 'Payments'[Flags] = SUM(Payments[flagged])
+
+    MEASURE 'Payments'[Flag rate] = DIVIDE([Flags], [Approvals])
+
+    MEASURE 'Payments'[Flagged value] = CALCULATE([Gross spend], KEEPFILTERS(Payments[flagged] = 1))
+
+    MEASURE 'Payments'[Prior month spend] = VAR MonthKey = SELECTEDVALUE(Payments[period])
+RETURN IF(NOT ISBLANK(MonthKey),
+    VAR PriorKey = FORMAT(EDATE(DATE(VALUE(LEFT(MonthKey, 4)), VALUE(RIGHT(MonthKey, 2)), 1), -1), "yyyy-MM")
+    RETURN CALCULATE([Net spend], REMOVEFILTERS(Payments[period]), Payments[period] = PriorKey)
+)
+
+    MEASURE 'Payments'[MoM growth] = DIVIDE([Net spend] - [Prior month spend], [Prior month spend])
+
+EVALUATE
+SUMMARIZECOLUMNS(Payments[period], "Spend", [Net spend], "Growth", [MoM growth], "Count", [Transactions])
+ORDER BY Payments[period]
