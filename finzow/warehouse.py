@@ -138,6 +138,13 @@ def refresh(conn, frames):
         )
         if attempts != len(t) or net != expected:
             raise ValueError("Money or row count failed reconciliation")
+        # Validate each reporting month as well as the overall ledger totals.
+        reconciliation = (ROOT / "sql" / "reconciliation.sql").read_text(
+            encoding="utf-8"
+        )
+        discrepancy = conn.execute(reconciliation).fetchone()
+        if discrepancy is not None:
+            raise ValueError(f"Monthly reconciliation failed for {discrepancy[0]}")
         conn.commit()
         return dict(attempts=attempts, net_paise=int(net), flagged=int(flagged))
     except Exception:
